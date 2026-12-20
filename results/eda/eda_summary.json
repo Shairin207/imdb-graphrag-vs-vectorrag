@@ -1,0 +1,8 @@
+{
+  "available_documents": 114379,
+  "selected_documents": 5000,
+  "parsed_documents": 5000,
+  "parse_errors": 0,
+  "sample_size_setting": 5000,
+  "random_seed": 42
+}

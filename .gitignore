@@ -1,0 +1,33 @@
+# Python / notebooks
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.venv/
+venv/
+# Local and secret configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+secrets.json
+# Raw inputs, generated artifacts, model weights and scratch outputs
+/data/raw/
+/data/processed/
+/artifacts/
+/outputs/
+/checkpoints/
+*.rar
+*.zip
+*.faiss
+*.safetensors
+*.pt
+*.pth
+*.bin
+# OS and editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

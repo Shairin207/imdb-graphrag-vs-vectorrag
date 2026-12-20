@@ -1,0 +1,8 @@
+{
+  "scope": "12 supplementary questions, 36 retrievals; six targeted hybrid generations optional",
+  "selection": "purposive; paraphrases intentionally remove exact quoted format; new movies already indexed",
+  "retrieval_device": "CPU",
+  "latency_warning": "Do not compare CPU latency directly with original GPU latency",
+  "hybrid_context_source": "original saved hybrid ranking for six targeted failures",
+  "generation_status": "GENERATED; HUMAN REVIEW PENDING"
+}

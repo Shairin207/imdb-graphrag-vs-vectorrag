@@ -1,0 +1,160 @@
+{
+  "corpus": "imdb_2000_seed42",
+  "generator_model": "microsoft/Phi-4-mini-instruct",
+  "expected_nodes": 46478,
+  "actual_nodes": 46478,
+  "expected_relationships": 77151,
+  "actual_relationships": 77151,
+  "node_import_seconds": 78.23482525899999,
+  "edge_import_seconds": 133.384044336,
+  "node_counts": [
+    {
+      "label": "Person",
+      "count": 32788
+    },
+    {
+      "label": "Keyword",
+      "count": 9519
+    },
+    {
+      "label": "Movie",
+      "count": 2000
+    },
+    {
+      "label": "Plot",
+      "count": 2000
+    },
+    {
+      "label": "Country",
+      "count": 74
+    },
+    {
+      "label": "Language",
+      "count": 72
+    },
+    {
+      "label": "Genre",
+      "count": 25
+    }
+  ],
+  "relationship_counts": [
+    {
+      "relationship": "ACTED_IN",
+      "count": 31922
+    },
+    {
+      "relationship": "DIRECTED",
+      "count": 2053
+    },
+    {
+      "relationship": "FROM_COUNTRY",
+      "count": 2222
+    },
+    {
+      "relationship": "HAS_GENRE",
+      "count": 4010
+    },
+    {
+      "relationship": "HAS_KEYWORD",
+      "count": 25547
+    },
+    {
+      "relationship": "HAS_PLOT",
+      "count": 2000
+    },
+    {
+      "relationship": "IN_LANGUAGE",
+      "count": 2116
+    },
+    {
+      "relationship": "PRODUCED",
+      "count": 4389
+    },
+    {
+      "relationship": "WROTE",
+      "count": 2892
+    }
+  ],
+  "retrieval_tests": [
+    {
+      "test_type": "movie",
+      "query": "E.T.: The Extra-Terrestrial",
+      "expected_match": true,
+      "result_count": 1,
+      "latency_seconds": 1.6063,
+      "status": "PASS",
+      "sample_result": "[{\"docid\": \"163988\", \"title\": \"E.T.: The Extra-Terrestrial\", \"year\": 1982, \"people\": [{\"name\": \"Spielberg, Steven\", \"role\": \"DIRECTED\"}, {\"name\": \"Spielberg, Steven\", \"role\": \"PRODUCED\"}, {\"name\": \"Mathison, Melissa\", \"role\": \"PRODUCED\"}, {\"name\": \"Kennedy, Kathleen (I)\", \"role\": \"PRODUCED\"}, {\"name\": \"Mathison, Melissa\", \"role\": \"WROTE\"}, {\"name\": \"Coyote, Peter\", \"role\": \"ACTED_IN\"}, {\"name\": \"Thomas, Henry (I)\", \"role\": \"ACTED_IN\"}, {\"name\": \"Howell, C. Thomas\", \"role\": \"ACTED_IN\"}, {\"name\": \"Kogan, Milt\", \"role\": \"ACTED_IN\"}, {\"name\": \"Hellendall, Jean-Paul\", \"role\": \"ACTED_IN\"}, {\"name\": \"Barrymore, Drew (I)\", \"role\": \"ACTED_IN\"}, {\"name\": \"Barton, Robert (I)\", \"role\": \"ACTED_IN\"}, {\"name\": \"Berkson, David (I)\", \"role\": \"ACTED_IN\"}, {\"name\": \"Cameron, Susan (I)\", \"role\": \"ACTED_IN\"}, {\"name\": \"Carlberg, David\", \"role\": \"ACTED_IN\"}, {\"name\": \"Darrell, Michael\", \"role\": \"ACTED_IN\"}, {\"name\": \"Eleniak, Erika\", \"role\": \"ACTED_IN\"}, {\"name\": \"Fowler Jr., Will\", \"role\": \"ACTED_IN\"}, {\"name\": \"Frye, Sean\", \"role\": \"ACTED_IN\"}, {\"name\": \"Grossman, Ted (I)\", \"role\": \"ACTED_IN\"}, {\"name\": \"Hartnett, Barbara\", \"role\": \"ACTED_IN\"}, {\"name\": \"Lampone, Alexander\", \"role\": \"ACTED_IN\"}, {\"name\": \"Lampone, Diane\", \"role\": \"ACTED_IN\"}, {\"name\": \"Lepre, Michael\", \"role\": \"ACTED_IN\"}, {\"name\": \"Lockhart, Anne (I)\", \"role\": \"ACTED_IN\"}, {\"name\": \"MacNaughton, Robert\", \"role\": \"ACTED_IN\"}, {\"name\": \"Makoff, Rhoda\", \"role\": \"ACTED_IN\"}, {\"name\": \"Martel, K.C.\", \"role\": \"ACTED_IN\"}, {\"name\": \"Murphy, Robert (III)\", \"role\": \"ACTED_IN\"}, {\"name\": \"O'Dell, David M. (III)\", \"role\": \"ACTED_IN\"}, {\"name\": \"Pesavento, Richard\", \"role\": \"ACTED_IN\"}, {\"name\": \"Sherry, Tom (I)\", \"role\": \"ACTED_IN\"}, {\"name\": \"Suskin, Mitch\", \"role\": \"ACTED_IN\"}, {\"name\": \"Swingler, Richard (I)\", \"role\": \"ACTED_IN\"}, {\"name\": \"Toth, Frank (I)\", \"role\": \"ACTED_IN\"}], \"genres\": [\"Drama\", \"Sci-Fi\", \"Family\", \"Adventure\", \"Fantasy\"], \"countries\": [\"USA\"], \"languages\": [\"English\"], \"keywords\": [\"alien\", \"gay-slur\", \"death\", \"children\", \"forest\", \"friendship\", \"brother-brother-relationship\", \"character-name-in-title\", \"mother-son-relationship\", \"stuffed-animal\", \"beer\", \"california\", \"drunk-scene\", \"school\", \"cult-favorite\", \"running\", \"brother-sister-relationship\", \"lifting-person-in-air\", \"dog\", \"bicycle\"], \"plots\": [\"Elliot is your normal boy, until one day, when he meets a little lost alien. Elliot decides to keep the alien, in which he gives the name E.T. Elliot works with E.T. in trying to find him a way to get back home. Elliot must make the difficult sacrifice. Whether to help his new friend or to lose him? Whatever the decision is, Elliot must keep him hidden, as someone else is out to look for him.\"]}]"
+    },
+    {
+      "test_type": "actor",
+      "query": "Henry Thomas",
+      "expected_match": true,
+      "result_count": 3,
+      "latency_seconds": 0.2692,
+      "status": "PASS",
+      "sample_result": "[{\"actor\": \"Thomas, Henry (I)\", \"title\": \"E.T.: The Extra-Terrestrial\", \"year\": 1982, \"docid\": \"163988\"}, {\"actor\": \"Thomas, Henry (I)\", \"title\": \"11:14\", \"year\": 2003, \"docid\": \"002061\"}]"
+    },
+    {
+      "test_type": "director",
+      "query": "Steven Spielberg",
+      "expected_match": true,
+      "result_count": 1,
+      "latency_seconds": 0.2771,
+      "status": "PASS",
+      "sample_result": "[{\"director\": \"Spielberg, Steven\", \"title\": \"E.T.: The Extra-Terrestrial\", \"year\": 1982, \"docid\": \"163988\"}]"
+    },
+    {
+      "test_type": "genre",
+      "query": "Drama",
+      "expected_match": true,
+      "result_count": 10,
+      "latency_seconds": 0.2733,
+      "status": "PASS",
+      "sample_result": "[{\"genre\": \"Drama\", \"title\": \"Caught in the Undertow\", \"year\": 1902, \"docid\": \"097121\"}, {\"genre\": \"Drama\", \"title\": \"Life and Passion of Christ\", \"year\": 1903, \"docid\": \"335681\"}]"
+    },
+    {
+      "test_type": "multi_hop_coactors",
+      "query": "Henry Thomas",
+      "expected_match": true,
+      "result_count": 10,
+      "latency_seconds": 0.2877,
+      "status": "PASS",
+      "sample_result": "[{\"actor\": \"Thomas, Henry (I)\", \"co_actor\": \"Cook, Rachael Leigh\", \"shared_movie\": \"11:14\", \"docid\": \"002061\"}, {\"actor\": \"Thomas, Henry (I)\", \"co_actor\": \"Foster, Ben (I)\", \"shared_movie\": \"11:14\", \"docid\": \"002061\"}]"
+    },
+    {
+      "test_type": "actor",
+      "query": "Mel Blanc",
+      "expected_match": true,
+      "result_count": 10,
+      "latency_seconds": 0.2389,
+      "status": "PASS",
+      "sample_result": "[{\"actor\": \"Blanc, Mel\", \"title\": \"Plenty of Money and You\", \"year\": 1937, \"docid\": \"436154\"}, {\"actor\": \"Blanc, Mel\", \"title\": \"Ace in the Hole\", \"year\": 1942, \"docid\": \"022203\"}]"
+    },
+    {
+      "test_type": "no_match",
+      "query": "zz_no_such_actor_zz",
+      "expected_match": false,
+      "result_count": 0,
+      "latency_seconds": 0.276,
+      "status": "PASS",
+      "sample_result": "[]"
+    }
+  ],
+  "smoke_tests_passed": 7,
+  "smoke_tests_total": 7,
+  "graph_validation_passed": true,
+  "invalid_endpoints": 0,
+  "unique_relationship_ids": 77151,
+  "citation_audit": {
+    "retrieved_docids": [
+      "163988"
+    ],
+    "model_cited_docids": [],
+    "invalid_citations": [],
+    "citation_status": "MISSING"
+  },
+  "transformers_version": "5.20.2",
+  "gpu": "Tesla T4",
+  "quantization": "4-bit NF4",
+  "sample_generation_seconds": 27.6105
+}

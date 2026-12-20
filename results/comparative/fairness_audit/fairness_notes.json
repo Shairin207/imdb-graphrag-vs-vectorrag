@@ -1,0 +1,15 @@
+{
+  "question_count": 30,
+  "answerable_count": 24,
+  "distinct_gold_movies": 10,
+  "structured_gold_verified": 18,
+  "original_metrics_preserved": true,
+  "limitations": [
+    "Template-aligned benchmark; no independent holdout tested here.",
+    "Q06 contains its answer in the question.",
+    "Semantic relevance may be non-exhaustive.",
+    "Name normalization can merge ambiguous identities.",
+    "Different retrieval and aggregation capabilities; comparison is end-to-end.",
+    "Hybrid answer generation not evaluated; latency environments differ."
+  ]
+}

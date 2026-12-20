@@ -1,0 +1,3 @@
+system,node_load_seconds,edge_load_seconds,embedding_seconds,index_seconds,note
+GraphRAG,78.23482525899999,133.384044336,,,Prior graph import/update time; constraint/index overhead not separately recorded
+VectorRAG,,,21.312115482999985,0.0007852489999891077,Prior vector build time; model download not included

@@ -1,0 +1,13 @@
+qid,question_type,question,gold_answer,gold_docids,gold_entities,gold_items,original_qid,experiment
+R01,single-hop,"Who directed E.T.: The Extra-Terrestrial, released in 1982?","Spielberg, Steven",['163988'],['Movie:163988'],"['Spielberg, Steven']",Q01,paraphrase
+R02,single-hop,Which genres does the 2003 film 11:14 belong to?,Comedy; Crime; Thriller,['002061'],['Movie:002061'],"['Comedy', 'Crime', 'Thriller']",Q02,paraphrase
+R03,multi-hop,Who directed the movies starring Henry Thomas that came out in 1982?,"Spielberg, Steven",['163988'],"['Person:Thomas, Henry (I)']","['Spielberg, Steven']",Q07,paraphrase
+R04,multi-hop,Which genres describe the 1982 films featuring Drew Barrymore?,Adventure; Drama; Family; Fantasy; Sci-Fi,['163988'],"['Person:Barrymore, Drew (I)']","['Adventure', 'Drama', 'Family', 'Fantasy', 'Sci-Fi']",Q10,paraphrase
+R05,aggregation,What is the number of different genres associated with Of Golf and God (2008)?,1,['407485'],['Movie:407485'],['1'],Q13,paraphrase
+R06,semantic,Identify the film in which a young elephant with oversized ears is ridiculed and receives help from a mouse.,Dumbo,['161990'],[],['Dumbo'],Q19,paraphrase
+R07,single-hop,"What are the director(s) of ""Metaihmio"" (1994)?","Karkanevatos, Panos",['366987'],['Movie:366987'],"['Karkanevatos, Panos']",,new_movie
+R08,single-hop,"What is the runtime in minutes of ""Angelo My Love"" (1983)?",115,['040303'],['Movie:040303'],['115'],,new_movie
+R09,single-hop,"What are the genres of ""Pyl"" (2005)?",Drama; Comedy; Sci-Fi,['449708'],['Movie:449708'],"['Drama', 'Comedy', 'Sci-Fi']",,new_movie
+R10,aggregation,"How many distinct genres are listed for ""The Human Duplicators"" (1965)?",1,['565573'],['Movie:565573'],['1'],,new_movie
+R11,aggregation,"How many distinct genres are listed for ""Spin"" (1995)?",2,['510487'],['Movie:510487'],['2'],,new_movie
+R12,aggregation,"How many distinct genres are listed for ""Two Blondes and a Redhead"" (1947)?",2,['622344'],['Movie:622344'],['2'],,new_movie

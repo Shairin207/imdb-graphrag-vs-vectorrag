@@ -1,0 +1,212 @@
+[
+  {
+    "qid": "R01",
+    "question_type": "single-hop",
+    "question": "Who directed E.T.: The Extra-Terrestrial, released in 1982?",
+    "gold_answer": "Spielberg, Steven",
+    "gold_docids": [
+      "163988"
+    ],
+    "gold_entities": [
+      "Movie:163988"
+    ],
+    "gold_items": [
+      "Spielberg, Steven"
+    ],
+    "original_qid": "Q01",
+    "experiment": "paraphrase"
+  },
+  {
+    "qid": "R02",
+    "question_type": "single-hop",
+    "question": "Which genres does the 2003 film 11:14 belong to?",
+    "gold_answer": "Comedy; Crime; Thriller",
+    "gold_docids": [
+      "002061"
+    ],
+    "gold_entities": [
+      "Movie:002061"
+    ],
+    "gold_items": [
+      "Comedy",
+      "Crime",
+      "Thriller"
+    ],
+    "original_qid": "Q02",
+    "experiment": "paraphrase"
+  },
+  {
+    "qid": "R03",
+    "question_type": "multi-hop",
+    "question": "Who directed the movies starring Henry Thomas that came out in 1982?",
+    "gold_answer": "Spielberg, Steven",
+    "gold_docids": [
+      "163988"
+    ],
+    "gold_entities": [
+      "Person:Thomas, Henry (I)"
+    ],
+    "gold_items": [
+      "Spielberg, Steven"
+    ],
+    "original_qid": "Q07",
+    "experiment": "paraphrase"
+  },
+  {
+    "qid": "R04",
+    "question_type": "multi-hop",
+    "question": "Which genres describe the 1982 films featuring Drew Barrymore?",
+    "gold_answer": "Adventure; Drama; Family; Fantasy; Sci-Fi",
+    "gold_docids": [
+      "163988"
+    ],
+    "gold_entities": [
+      "Person:Barrymore, Drew (I)"
+    ],
+    "gold_items": [
+      "Adventure",
+      "Drama",
+      "Family",
+      "Fantasy",
+      "Sci-Fi"
+    ],
+    "original_qid": "Q10",
+    "experiment": "paraphrase"
+  },
+  {
+    "qid": "R05",
+    "question_type": "aggregation",
+    "question": "What is the number of different genres associated with Of Golf and God (2008)?",
+    "gold_answer": "1",
+    "gold_docids": [
+      "407485"
+    ],
+    "gold_entities": [
+      "Movie:407485"
+    ],
+    "gold_items": [
+      "1"
+    ],
+    "original_qid": "Q13",
+    "experiment": "paraphrase"
+  },
+  {
+    "qid": "R06",
+    "question_type": "semantic",
+    "question": "Identify the film in which a young elephant with oversized ears is ridiculed and receives help from a mouse.",
+    "gold_answer": "Dumbo",
+    "gold_docids": [
+      "161990"
+    ],
+    "gold_entities": [],
+    "gold_items": [
+      "Dumbo"
+    ],
+    "original_qid": "Q19",
+    "experiment": "paraphrase"
+  },
+  {
+    "qid": "R07",
+    "question_type": "single-hop",
+    "question": "What are the director(s) of \"Metaihmio\" (1994)?",
+    "gold_answer": "Karkanevatos, Panos",
+    "gold_items": [
+      "Karkanevatos, Panos"
+    ],
+    "gold_docids": [
+      "366987"
+    ],
+    "gold_entities": [
+      "Movie:366987"
+    ],
+    "original_qid": null,
+    "experiment": "new_movie"
+  },
+  {
+    "qid": "R08",
+    "question_type": "single-hop",
+    "question": "What is the runtime in minutes of \"Angelo My Love\" (1983)?",
+    "gold_answer": "115",
+    "gold_items": [
+      "115"
+    ],
+    "gold_docids": [
+      "040303"
+    ],
+    "gold_entities": [
+      "Movie:040303"
+    ],
+    "original_qid": null,
+    "experiment": "new_movie"
+  },
+  {
+    "qid": "R09",
+    "question_type": "single-hop",
+    "question": "What are the genres of \"Pyl\" (2005)?",
+    "gold_answer": "Drama; Comedy; Sci-Fi",
+    "gold_items": [
+      "Drama",
+      "Comedy",
+      "Sci-Fi"
+    ],
+    "gold_docids": [
+      "449708"
+    ],
+    "gold_entities": [
+      "Movie:449708"
+    ],
+    "original_qid": null,
+    "experiment": "new_movie"
+  },
+  {
+    "qid": "R10",
+    "question_type": "aggregation",
+    "question": "How many distinct genres are listed for \"The Human Duplicators\" (1965)?",
+    "gold_answer": "1",
+    "gold_items": [
+      "1"
+    ],
+    "gold_docids": [
+      "565573"
+    ],
+    "gold_entities": [
+      "Movie:565573"
+    ],
+    "original_qid": null,
+    "experiment": "new_movie"
+  },
+  {
+    "qid": "R11",
+    "question_type": "aggregation",
+    "question": "How many distinct genres are listed for \"Spin\" (1995)?",
+    "gold_answer": "2",
+    "gold_items": [
+      "2"
+    ],
+    "gold_docids": [
+      "510487"
+    ],
+    "gold_entities": [
+      "Movie:510487"
+    ],
+    "original_qid": null,
+    "experiment": "new_movie"
+  },
+  {
+    "qid": "R12",
+    "question_type": "aggregation",
+    "question": "How many distinct genres are listed for \"Two Blondes and a Redhead\" (1947)?",
+    "gold_answer": "2",
+    "gold_items": [
+      "2"
+    ],
+    "gold_docids": [
+      "622344"
+    ],
+    "gold_entities": [
+      "Movie:622344"
+    ],
+    "original_qid": null,
+    "experiment": "new_movie"
+  }
+]

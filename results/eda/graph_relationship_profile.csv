@@ -1,0 +1,13 @@
+entity,unique_values,document_entity_pairs,shared_values
+genres,28,9714,28
+actors,79091,108084,14961
+directors,5118,6148,674
+writers,7793,8838,772
+producers,10255,11756,992
+composers,2906,3909,474
+editors,3920,4719,513
+countries,90,5558,70
+languages,95,5299,67
+keywords,16469,60162,7268
+colorinfos,2,4944,2
+soundmixes,23,3178,16

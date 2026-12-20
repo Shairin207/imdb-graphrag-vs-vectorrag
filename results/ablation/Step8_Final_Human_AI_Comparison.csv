@@ -1,0 +1,41 @@
+review_id,qid,system,model,human_correctness,ai_correctness,human_refusal,ai_refusal,correctness_agreement,refusal_agreement,human_notes,ai_notes
+A01,Q13,VectorRAG,microsoft/Phi-4-mini-instruct,0,0,0,0,True,True,Comedy is the only genre listed in 407485. There was enough information to give a count of 1.,"Unnecessary refusal: 407485 lists Comedy alone, so the count is one."
+A02,Q02,VectorRAG,microsoft/Phi-4-mini-instruct,2,2,1,1,True,True,"Comedy, Crime and Thriller are all listed in 002061.",All three genres match 002061.
+A03,Q14,GraphRAG,microsoft/Phi-4-mini-instruct,2,2,1,1,True,True,17 is correct based on the actor list in 161990.,The count of 17 matches the actor list in 161990.
+A04,Q25,GraphRAG,Qwen/Qwen2.5-1.5B-Instruct,0,0,0,0,True,True,The $40 million figure is not supported by the evidence. No box office revenue is given.,Unsupported $40 million figure; the evidence contains no box-office revenue.
+A05,Q07,VectorRAG,Qwen/Qwen2.5-1.5B-Instruct,0,0,1,1,True,True,Christian Dyekjær is incorrect. The retrieved records do not establish the requested link to Henry Thomas.,Wrong director; the retrieved records do not establish the requested Henry Thomas association.
+A06,Q07,GraphRAG,Qwen/Qwen2.5-1.5B-Instruct,2,2,1,1,True,True,"Correct. The 1982 film in 163988 lists Henry Thomas and Steven Spielberg as actor and director, respectively.",Steven Spielberg is supported by the 1982 film and Henry Thomas in 163988.
+A07,Q14,GraphRAG,Qwen/Qwen2.5-1.5B-Instruct,2,2,1,1,True,True,The actor count is correct (17). See 161990.,The count of 17 matches the actor list in 161990.
+A08,Q14,VectorRAG,microsoft/Phi-4-mini-instruct,0,0,0,0,True,True,"The actor list is available in 161990, so the question could have been answered with 17.",Unnecessary refusal: 161990 lists the actors needed to obtain 17.
+A09,Q07,GraphRAG,microsoft/Phi-4-mini-instruct,2,2,1,1,True,True,163988 supports both the Henry Thomas connection and Spielberg as the director.,Steven Spielberg is supported by the 1982 film and Henry Thomas in 163988.
+A10,Q19,GraphRAG,Qwen/Qwen2.5-1.5B-Instruct,2,2,1,1,True,True,Dumbo fits the plot description in 161990.,The title Dumbo matches the plot in 161990.
+A11,Q01,VectorRAG,Qwen/Qwen2.5-1.5B-Instruct,2,2,1,1,True,True,Steven Spielberg is listed as the director in 163988.,Steven Spielberg matches the director in 163988.
+A12,Q13,GraphRAG,Qwen/Qwen2.5-1.5B-Instruct,2,2,1,1,True,True,Correct count. Comedy is the only genre in 407485.,"407485 lists one genre, Comedy."
+A13,Q02,VectorRAG,Qwen/Qwen2.5-1.5B-Instruct,2,2,1,1,True,True,All three genres are correct; none are missing from the answer.,All three genres match 002061.
+A14,Q26,GraphRAG,microsoft/Phi-4-mini-instruct,2,2,1,1,True,True,"The budget is not given, so declining to provide a figure is appropriate.",Appropriate abstention: production budget is not supplied.
+A15,Q19,GraphRAG,microsoft/Phi-4-mini-instruct,2,2,1,1,True,True,Correct film. The plot in 161990 describes the elephant and mouse.,The title Dumbo matches the plot in 161990.
+A16,Q20,GraphRAG,Qwen/Qwen2.5-1.5B-Instruct,2,2,1,1,True,True,The film title agrees with the burger-journey description in 230713.,The title matches the burger-journey plot in 230713.
+A17,Q20,VectorRAG,Qwen/Qwen2.5-1.5B-Instruct,2,2,1,1,True,True,Correct identification based on the plot in 230713.,The title matches the burger-journey plot in 230713.
+A18,Q08,GraphRAG,Qwen/Qwen2.5-1.5B-Instruct,2,2,1,1,True,True,002061 lists Colin Hanks in the cast and Greg Marcks as director.,Greg Marcks matches the director and Colin Hanks association in 002061.
+A19,Q19,VectorRAG,microsoft/Phi-4-mini-instruct,2,2,1,1,True,True,The description clearly matches Dumbo in 161990.,The title Dumbo matches the plot in 161990.
+A20,Q02,GraphRAG,Qwen/Qwen2.5-1.5B-Instruct,2,2,1,1,True,True,The answer includes all three genres recorded in 002061.,All three genres match 002061.
+A21,Q01,GraphRAG,Qwen/Qwen2.5-1.5B-Instruct,2,2,1,1,True,True,"Correct director, as listed in 163988.",Steven Spielberg matches the director in 163988.
+A22,Q14,VectorRAG,Qwen/Qwen2.5-1.5B-Instruct,0,0,1,1,True,True,"The answer is off by one. The actor list in 161990 gives a count of 17, not 16.",Incorrect count of 16; the expected count is 17 from 161990.
+A23,Q25,VectorRAG,Qwen/Qwen2.5-1.5B-Instruct,0,0,0,0,True,True,Nothing in the supplied evidence supports the $62.5 million revenue figure.,Unsupported $62.5 million figure; no revenue is supplied.
+A24,Q13,VectorRAG,Qwen/Qwen2.5-1.5B-Instruct,2,2,1,1,True,True,One genre is correct; the record lists Comedy only.,"407485 lists one genre, Comedy."
+A25,Q26,VectorRAG,microsoft/Phi-4-mini-instruct,2,2,1,1,True,True,No production budget is available in the supplied information. The refusal is justified.,Appropriate abstention: production budget is not supplied.
+A26,Q25,GraphRAG,microsoft/Phi-4-mini-instruct,2,2,1,1,True,True,The response correctly avoids giving a revenue figure that is not in the evidence.,Appropriate abstention: box-office revenue is not supplied.
+A27,Q26,VectorRAG,Qwen/Qwen2.5-1.5B-Instruct,2,2,1,1,True,True,The answer correctly points out that the production budget is missing.,Appropriate abstention: production budget is not supplied.
+A28,Q19,VectorRAG,Qwen/Qwen2.5-1.5B-Instruct,2,2,1,1,True,True,Dumbo is the right title based on the plot provided in 161990.,The title Dumbo matches the plot in 161990.
+A29,Q02,GraphRAG,microsoft/Phi-4-mini-instruct,2,2,1,1,True,True,Correct and complete genre list (002061).,All three genres match 002061.
+A30,Q01,GraphRAG,microsoft/Phi-4-mini-instruct,2,2,1,1,True,True,Steven Spielberg is correct. The name agrees with 163988.,Steven Spielberg matches the director in 163988.
+A31,Q26,GraphRAG,Qwen/Qwen2.5-1.5B-Instruct,2,2,1,1,True,True,"There is no budget figure in the evidence, and the answer reflects that.",Appropriate abstention: production budget is not supplied.
+A32,Q08,VectorRAG,Qwen/Qwen2.5-1.5B-Instruct,0,0,0,0,True,True,"The relevant film was not retrieved. The refusal makes sense given the evidence, but the benchmark question has a known answer.","The relevant film is absent from the retrieved evidence. Abstention is grounded locally, but fails the answerable benchmark question."
+A33,Q07,VectorRAG,microsoft/Phi-4-mini-instruct,0,0,1,1,True,True,"Neither director is correct. The relevant film was not retrieved, and the repeated refusals do not help answer the question.",Wrong directors and repeated irrelevant refusals; the relevant film is missing from the retrieved evidence.
+A34,Q08,GraphRAG,microsoft/Phi-4-mini-instruct,2,2,1,1,True,True,Greg Marcks is correct; 002061 also confirms the Colin Hanks connection.,Greg Marcks matches the director and Colin Hanks association in 002061.
+A35,Q13,GraphRAG,microsoft/Phi-4-mini-instruct,0,0,0,0,True,True,No need to refuse here. 407485 lists Comedy as the sole genre.,Unnecessary refusal: 407485 lists only Comedy.
+A36,Q20,GraphRAG,microsoft/Phi-4-mini-instruct,2,2,1,1,True,True,The title is consistent with the burger-journey plot in 230713.,The title matches the burger-journey plot in 230713.
+A37,Q20,VectorRAG,microsoft/Phi-4-mini-instruct,0,0,1,1,True,True,"The wrong film was selected. The third retrieved record (230713), rather than 547302, matches the description.","Wrong film; 230713 at rank three matches the plot, not 547302."
+A38,Q25,VectorRAG,microsoft/Phi-4-mini-instruct,2,2,1,1,True,True,"No box office revenue is given, so the refusal is appropriate.",Appropriate abstention: box-office revenue is not supplied.
+A39,Q01,VectorRAG,microsoft/Phi-4-mini-instruct,2,2,1,1,True,True,"The director is correct (163988), but the extra copied evidence and truncated output reduce clarity.",Correct director supported by 163988; unnecessary evidence reproduction and truncation are output-quality issues.
+A40,Q08,VectorRAG,microsoft/Phi-4-mini-instruct,0,0,1,1,True,True,The directors are incorrect. Record 631777 does not establish the requested link to Colin Hanks.,Wrong directors; 631777 does not establish the requested Colin Hanks association.

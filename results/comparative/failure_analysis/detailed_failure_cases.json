@@ -1,0 +1,414 @@
+[
+  {
+    "case_id": "F01",
+    "qid": "Q03",
+    "system": "VectorRAG",
+    "question_type": "single-hop",
+    "question": "What are the languages of \"Harold & Kumar Go to White Castle\" (2004)?",
+    "gold_answer": "Hindi; English",
+    "generated_answer": "The dataset does not provide enough information to answer this question.",
+    "gold_docids": [
+      "230713"
+    ],
+    "retrieved_docids": [
+      "230713",
+      "136682",
+      "268161",
+      "327141",
+      "178812"
+    ],
+    "sent_docids": [
+      "230713",
+      "136682",
+      "268161",
+      "327141",
+      "178812"
+    ],
+    "sent_evidence": [
+      {
+        "docid": "230713",
+        "text": "Title: Harold & Kumar Go to White Castle\nType: movie\nYear: 2004\nRuntime minutes: 88\nActors: Akerman, Malin; Anderson, Anthony (I); Andrews, Thea; Archibald, Gary; Banks, Boyd; Barcelona, Nick; Bochart, Dan; Borbridge, Brad; Boylan, John (II); Braun, Steve (II); Cho, John; D'Orsay, Brooke; DiTata, Steven; Embry, Ethan; Fichera, J. Blake; Garcés, Paula; Harris, Neil Patrick; Hill, Jennifer (VII); Howell, Albert; Hurwitz, Jon; Jobin-Bevans, Sandy; Kelton, Kate; Kennedy, Jamie (I); Krumholtz, David (I); Lee, Bobby (I); Majumder, Shaun; Meloni, Christopher; Penn, Kal; Prentice, Jordan; Reynolds, Ryan (I); Schlossberg, Hayden; Sheer, Mike; Sitahal, Errol; Sood, Rick; Spadone, Frank; Thomas, Eddie Kaye; Thompson, Christopher (X); Tiefenbach, Dov; Tinkler, Robert; Tsarouchas, Angelo; Warry-Smith, Dan; Willard, Fred; Williams, Gary Anthony; Woo, Travis\nDirectors: Leiner, Danny\nWriters: Hurwitz, Jon; Schlossberg, Hayden\nProducers: Miller, Jim (VIII); Dale, J. Miles; Brewington, David; Drake, Joseph; Huth, Hanno; Lorenz, Carsten H.W.; Ryan, Luke (I); Stern, James D.; Kahane, Nathan; Shapiro, Greg (I)\nGenres: Comedy; Adventure\nCountries: Germany; Canada; USA\nLanguages: Hindi; English\nKeywords: laptop; blood-spurting; police-officer; smoking-marijuana; elevator; foursome; doctor; nudity; drug; brother-brother-relationship; crush; gay-man; interracial-romance; urination-scene; police; skateboard; punctuation-in-title; road-trip; father-son-relationship; high-speed-pursuit; princeton; cop; stoner; munchies; drugs; drug-dealing; hit; wilhelm-scream; xtc; adultery; car-accident; new-jersey; craving; foot-chase; police-car-siren; interracial-friendship; gunshot-wound; stoner-comedy; indian-american; cult-favorite; bong-hits; threesome; drug-trip; crude-humour; jail; drug-references; singing-in-car; twins; hang-glider; operating-room; tow-truck; restaurant; fast-food; redneck; ecstasy-pill; marijuana; cannabis; teen-movie; pot; dope; stolen-car; sex; grass; reference-to-white-castle; bare-breasts; joint; smoking; hospital; marijuana-joint; college; one-night; friendship; party-boy; korean-american; muggle; cannabis-use; hang-gliding; male-nudity; weed; reefer; pot-smoking; asian-american; hamburger; cubicle; female-sitting-on-toilet; redemption; male-full-back-nudity; male-rear-nudity; farting-contest; cheetah; topless; computer; female-nudity; cocaine; white-castle; raccoon; police-car; racial-slur; sexual-humor; ganja; stoned; loyalty; reference-to-britney-spears; breasts; police-chase; foot-pursuit; character-name-in-title; amsterdam-netherlands; scary-stranger; driving-while-stoned; racism; flatulence; party; cult-comedy\nPlot: Harold Lee and Kumar Patel are two stoners who end up getting the munchies. What they crave the most after seeing a TV advertisement, is a trip to White Castle. So from here, follows a journey for the burgers they require. On their way they will encounter many obstacles including a raccoon, a racist officer, and a horny Neil Patrick Harris."
+      },
+      {
+        "docid": "136682",
+        "text": "Title: Den som frykter ulven\nType: movie\nYear: 2004\nRuntime minutes: None\nActors: Armand, Gisken; Bom, Lars; Borg Weedon, Harald William; Elvik, Kjersti; Goody, Laila; Hennie, Aksel; Hoff, Stig Henrik; Jansen, Per (I); Joner, Kristoffer; Kahn, M. Shiraz; Kjellsby, Jorunn; Kjensli, Stian; Lindbeck, Benedikte; Lydersen, Asta Busingye; Myklebost Foss, Mikkel; Schau, Finn; Såheim, Fridtjov; Sørensen, Leif; Valheim Hagen, Pål Sverre\nDirectors: Hörtnagl, Erich\nWriters: Ahnhem, Stefan; Fossum, Karin\nProducers: Glad, Mogens; Lindeborg, Poul Erik; Gjerdrum, Finn; Kvae, Stein B.; Lockertsen, Trond G.; Hauge, Torleif\nGenres: Thriller; Crime\nCountries: Norway\nLanguages: Norwegian; Danish\nKeywords: hostage; police; bank-robbery; mental-illness; based-on-novel; therapist; sex; murder; archery; investigation; female-frontal-nudity\nPlot: Escaped mental patient, Erkki, is the prime suspect in the brutal murder of an old widow. Only Sara Rask, Erkki's therapist, believes Erkki to be innocent. While she cooperates with detective Karsten Skov to find her patient, Erkki is at the wrong place at the wrong time, being taken hostage by bank robber Morgan. But after completing the perfect getaway, Morgan gets more than he bargained for when Erkki refuses to be set free."
+      },
+      {
+        "docid": "268161",
+        "text": "Title: Io no spik inglish\nType: movie\nYear: 1995\nRuntime minutes: None\nActors: Armstead, John; Ballerio, Antonio; Belfiore, Andrea; Biavati, Giorgio; Boris, Nicoletta; Ford, Gabrielle; La Giglia, Mauro; Martínez, Loredana; Migliacci, Laura; Price, Ian (I); Villaggio, Paolo\nDirectors: Vanzina, Carlo\nWriters: Vanzina, Carlo; Vanzina, Enrico\nProducers: Lucisano, Fulvio; Vanzina, Carlo; Vanzina, Enrico\nGenres: Comedy\nCountries: Italy\nLanguages: Italian\nKeywords: language-learning; student; italian-abroad; italian; britain; school; language-barrier\nPlot: If Sergio Colombo, a middle age man, doesn't want to lose his job, has to attend a full immersion English course in UK. So Sergio leave his wife and son and reaches a school full of terrible kids. Obviously he is the only adult and the worse student. Learning English hasn't been never so hard."
+      },
+      {
+        "docid": "327141",
+        "text": "Title: Le train\nType: movie\nYear: 1973\nRuntime minutes: 95\nActors: Alric, Jacques; Amiot, Paul; Arrighi, Nike; Attal, Henri; Biraud, Maurice; Bonifas, Paul; Castaldi, Jean-Pierre; Collet, Pierre (I); Degeorge, Gérard; Duplaix, Michel; Durou, Danielle; Galland, Jacques; Hubert, Georges; Ibanez, Roger; Jacquet, Dany; Landry, Simone; Le Gallou, Isabelle; Le Person, Paul; Leclerc, Martine (I); Legrand, Lucienne (I); Lescot, Jean; Marquand, Serge; Maury, Jacques (I); Mazzieri, Franco; Montesantos, Roselyne; Nell, Carlo; Retbi, André; Rispal, Jacques; Rouyer, André; Spanelly, Georges; Trintignant, Jean-Louis; Turlier, Jean; Valorbe, François\nDirectors: Granier-Deferre, Pierre\nWriters: Not recorded\nProducers: Not recorded\nGenres: War; Drama\nCountries: France; Italy\nLanguages: French\nKeywords: wwii; france; based-on-novel; train; 1940s; beautiful-woman; french-resistance\nPlot: May 1940 - Germany invades Europe, people panic and try to flee by any means possible. In France, Julien, a radio repairman, boards a train with his wife and child. As the men are placed in cattle cars with only the women and elderly allowed in the passenger cars, events begin their fateful turning as the insignificant repairman encounters an attractive fugitive and love begins - a doomed love."
+      },
+      {
+        "docid": "178812",
+        "text": "Title: English Transport 'Arundel Castle' Leaving for the Transvaal with British Troops\nType: movie\nYear: 1900\nRuntime minutes: None\nActors: Not recorded\nDirectors: Not recorded\nWriters: Not recorded\nProducers: Not recorded\nGenres: Not recorded\nCountries: USA\nLanguages: Not recorded\nKeywords: Not recorded\nPlot: Her decks are crowded with an enthusiastic assembly of British soldiers, waving adieus to friends and dear ones they are leaving behind. The nation's colors at the stern show in whose cause these brave fellows are risking their lives and limbs. This picture never fails to deeply impress any observer with any loyalty in his veins."
+      }
+    ],
+    "gold_evidence_delivered": true,
+    "original_judge_correctness_0_to_1": 1.0,
+    "audited_grade_0_to_2": 0.0,
+    "audit_source": "explicit_refusal_rule",
+    "failure_type": "Incorrect refusal",
+    "failure_stage": "generation",
+    "root_cause_interpretation": "Rank 1 document 230713 contains Languages: Hindi; English. The response refuses despite sufficient evidence.",
+    "proposed_remedy_not_tested": "Extract requested metadata or validate refusals against matching evidence."
+  },
+  {
+    "case_id": "F02",
+    "qid": "Q07",
+    "system": "VectorRAG",
+    "question_type": "multi-hop",
+    "question": "What are the director(s) of the 1982 movie(s) featuring \"Henry Thomas\"?",
+    "gold_answer": "Spielberg, Steven",
+    "generated_answer": "The directors of the 1982 movie(s) featuring \"Henry Thomas\" are Fergal Rock and Christian Dyekjær. The dataset does not provide enough information to answer the question about the directors of the movie \"Henry & Sunny.\" The dataset does not provide enough information to answer the question about the directors of the movie \"Spillets regler.\" The dataset does not provide enough information to answer the question about the directors of the movie \"Don't Blink.\" The dataset does not provide enough information to answer the question about the directors of the movie \"The Man from Snowy River.\" The dataset does not provide enough information to answer the question about the directors of the movie \"Timerider: The Adventure of Lyle Swann.\" The dataset does not provide enough information to answer the question about the directors of the movie \"Henry & Sunny.\" The dataset does not provide enough information to answer the question about the directors of the movie \"Spillets regler.\" The dataset does not provide enough information to answer the question about the directors of the movie \"Don't Blink.\" The dataset does not provide enough information to answer the question about the directors of the movie \"The Man from Snowy River.\" The dataset does not provide enough information to answer the question about the directors of the movie \"Timerider: The Adventure of Lyle Swann.\" The dataset does not provide enough information to answer the question about the directors of the movie \"Henry & Sunny.\" The dataset does not provide enough information to answer the question about the directors of the movie \"Spillets regler.\" The dataset does not provide enough information to answer the question about the directors of the movie \"Don't Blink.\" The dataset does not provide enough information to answer the question about the directors of the movie \"The Man from Snowy River.\" The dataset does not provide enough information to answer the question about the directors of the movie \"Timerider: The Adventure of Lyle",
+    "gold_docids": [
+      "163988"
+    ],
+    "retrieved_docids": [
+      "235608",
+      "510478",
+      "155436",
+      "574854",
+      "608713"
+    ],
+    "sent_docids": [
+      "235608",
+      "510478",
+      "155436",
+      "574854",
+      "608713"
+    ],
+    "sent_evidence": [
+      {
+        "docid": "235608",
+        "text": "Title: Henry & Sunny\nType: movie\nYear: 2009\nRuntime minutes: 15\nActors: Bragança, Paulo; Cotter, Dorothy; Jackson, Sam (VI); Keenan, Matthew; Kiernan, Paul (III); Leddy, Tony; Mackey, Frank; O'Sullivan, Dan (IV); Prior, Gavin\nDirectors: Rock, Fergal\nWriters: Rock, Fergal\nProducers: Russell-Conway, Orla\nGenres: Drama; Short; Comedy; Romance; Fantasy\nCountries: Ireland\nLanguages: English\nKeywords: cat-show; celebrity; recession; satire; comedia; student-film; unemployment; circus; magical-realism; disability; clown; soap-opera\nPlot: In a time of unprecedented economic depression, mass unemployment and civil unrest, one group has borne the bunt of society's scorn - the clowns. Henry & Sunny is the bittersweet tale of Henry, an unemployed clown, in love with the famous soap opera actress, Sunny Carmichael. He writes her letters daily yet fear of rejection prevents him from disclosing his return address. Sunny, stifled by a sycophantic showbiz world, reciprocates Henry's feelings but is tragically unable to reach him. Beautifully photographed in high contrast black & white, Henry & Sunny is a melancholy tale of true love against all odds."
+      },
+      {
+        "docid": "510478",
+        "text": "Title: Spillets regler\nType: movie\nYear: 2008\nRuntime minutes: 90\nActors: Gantzler, Peter; Hemmingsen, Morten Aaskov; Prip, Henrik; Weyde, Niels\nDirectors: Dyekjær, Christian\nWriters: Oldenburg, Nynne\nProducers: Fleischer, Michael (II); Rank, Christian\nGenres: Comedy\nCountries: Denmark\nLanguages: Danish\nKeywords: Not recorded\nPlot: MOVING UP is a tragicomic story about the psychologist Manfred who suffers from strong inferiority complexes. Manfred is a senior lecturer at the Institute of Psychology at a Danish university. He is ambitious and strives for success and recognition from his surroundings, but he is tormented by a feeling of being invisible and underestimated. When a prestigious professorship at his university becomes vacant, Manfred sees an opportunity to obtain the recognition and fame he has been longing for. But from his striving towards success arises a paranoid (mis)conception that everybody around him are trying to destroy his possibilities. Manfred gives battle and will stop at nothing to reach his goal. He wants to become a professor at any price."
+      },
+      {
+        "docid": "155436",
+        "text": "Title: Don't Blink\nType: movie\nYear: 2008\nRuntime minutes: None\nActors: Castro, Pablo (II); Cox, Jeff (VI); Dent, Jason; Digman, Jake; Fike, Richard; Flemming, Rich; Heiland, Amy; Heiland, Bill; Heiland, Jay; Heiland, Jedd; Heiland, Joe; Kalikas, Greg; Kirby, Mark (IV); Marinelli, Marcus; Tarvin, Tim\nDirectors: Wallace Jr., Mark\nWriters: Not recorded\nProducers: Carmichael, Jonathon; Wilkinson, Michael (IX)\nGenres: Documentary\nCountries: USA\nLanguages: English\nKeywords: Not recorded\nPlot: Follow MMA sensation Joe Heiland as he carries on his quest for domination in the exciting world of mixed martial arts. Our story begins as \"Smokin\" Joe wins the National Amateur Championship title in the NAAFS Welterweight (156-170 lbs.) division. Join us as we follow his everyday life, his training, and the pressure that comes with being an undefeated fighter taking his record to the next level as an aspiring professional. Don't Blink as we take you behind the scenes to see where Joe came from, and what drives him to be the best. Meet his coaches, see his training and experience the action firsthand in this one-of-a-kind documentary."
+      },
+      {
+        "docid": "574854",
+        "text": "Title: The Man from Snowy River\nType: movie\nYear: 1982\nRuntime minutes: 102\nActors: Bayly, Lorraine; Black, Rocky (I); Bonner, Tony; Bradshaw, David (I); Burlinson, Tom; Burrowes, Geoff; Comerford, Gerard; Connley, Ken; Coombes, John (II); Daniels, Adrian; Donovan, Terence (I); Douglas, Kirk (I); Dysart, Tommy; Egan, Basil; Egan, Gerald; Egan, Noel; Eynon, Howard; Forrest, Dick; Harris, Heath; Haywood, Chris; Hearn, Frank; Hulse, Mick; Jago, June; James, Jim (IV); Jury, Joe (I); Kerr, Bruce; Lovick, Charlie; Lovick, Jack; Lovick, John (I); Lowe, Robert (I); Maher, Peter (I); McCormack, Bruce; McElroy, Peter; McKay, Stan; Mercurio, Gus; Nash, John (I); Parkes, Lloyd; Purcell, Brendan; Purcell, Greg; Purcell, Jack (I); Purcell, Paul (I); Purcell, Rob; Purcell, Ron; Purcell, Tom (I); Scanlon, Max; Spottiswood, Ricky; Stacey, Bill; Steele, Kristopher; Stewart, Kevin (I); Stoney, Graeme; Thompson, Jack (I); Trifunovic, Louis; Vienna, Bob; Wallis, Bernie; Wallis, Brian; Wallis, Chester; Wallis, Peter (I); Walsh, Jim (I); Walsh, Terry (I); Willoughby, Bill; Zimmerman, Ian\nDirectors: Miller, George (I)\nWriters: Cullen, Cul; Dixon, John (I)\nProducers: Edgley, Michael; Wincer, Simon; Burrowes, Geoff\nGenres: Drama; Family; Romance; Western\nCountries: Australia\nLanguages: English\nKeywords: river; wild-horse; horse; australian-outback; brumby; same-actor-playing-two-characters; based-on-poem; independent-film; stallion; stockman; australia; cowboy; estranged-twin; grazier; twin; 1890s; place-name-in-title; australian; ranch; same-actor-playing-twin-role; whipcracking\nPlot: Jim Craig has lived his first 18 years in the mountains of Australia on his father's farm. The death of his father forces him to go to the low lands to earn enough money to get the farm back on its feet. Kirk Douglas plays two roles as twin brothers who haven't spoken for years, one of whom was Jim's father's best friend and the other of whom is the father of the girl he wants to marry. A 20 year old feud re-erupts, catching Jim and Jessica in the middle of it as Jim is accused of letting a prize stallion loose."
+      },
+      {
+        "docid": "608713",
+        "text": "Title: Timerider: The Adventure of Lyle Swann\nType: movie\nYear: 1982\nRuntime minutes: 94\nActors: Bahnks, Jonathan; Bauer, Belinda (I); Chadwyck, Sam; Coyote, Peter; Dear, Oliver; Dear, Susan; Dear, William; DiPrima, Joseph V.; Dillen, Rusty; Dunbar, Robert (II); Edmondson, Audie; Edmondson, Buddy; Gardenhire, Raleigh; Garrett, Christopher (III); Gordon, Bruce (II); Hines, Andrew; Johnson, Reginald (I); Jones, L.Q.; Jones, Luke (II); Lauter, Ed; Leyba, Tommy (I); Masur, Richard; McCalman, Macon; Mead, Philip L.; Monkette, Gibbeaun; Mulkey, Chris; Nesmith, Michael; Plagge, Curtis; Quintana, Ernie; Rains, Luce; Sandoval, Miguel (I); Smith, Manny; Swain, Alan (I); Valdez, Ray; Walter, Tracey; Ward, Fred (I); Zeller, Ben\nDirectors: Dear, William\nWriters: Dear, William; Nesmith, Michael\nProducers: Berman, Lester; Gittes, Harry; Nesmith, Michael\nGenres: Comedy; Western; Adventure; Action; Sci-Fi\nCountries: USA\nLanguages: English\nKeywords: experiment; twist-in-the-end; independent-film; motorcycle; cult-western; man-forced-to-strip; character-name-in-title; time-travel\nPlot: Lyle, a motorcycle champion is traveling the Mexican desert, when he find himself in the action radius of a time machine. So he find himself one century back in the past between rapists, thiefs and murderers...."
+      }
+    ],
+    "gold_evidence_delivered": false,
+    "original_judge_correctness_0_to_1": 0.0,
+    "audited_grade_0_to_2": 0.0,
+    "audit_source": "human_review",
+    "failure_type": "Multi-hop retrieval failure",
+    "failure_stage": "retrieval + generation",
+    "root_cause_interpretation": "Gold document 163988 is absent; the named directors belong to unrelated 2009 and 2008 movies.",
+    "proposed_remedy_not_tested": "Combine lexical/entity matching, year filtering and reranking."
+  },
+  {
+    "case_id": "F03",
+    "qid": "Q10",
+    "system": "VectorRAG",
+    "question_type": "multi-hop",
+    "question": "What are the genres of the 1982 movie(s) featuring \"Drew Barrymore\"?",
+    "gold_answer": "Adventure; Drama; Family; Fantasy; Sci-Fi",
+    "generated_answer": "The genres of the 1982 movie featuring Drew Barrymore are Drama, Comedy, Adventure, Fantasy, Sci-Fi, Romance, Western, and Independent Film. These genres are found in the movie \"E.T.: The Extra-Terrestrial.\"",
+    "gold_docids": [
+      "163988"
+    ],
+    "retrieved_docids": [
+      "155436",
+      "231442",
+      "239214",
+      "163988",
+      "377040"
+    ],
+    "sent_docids": [
+      "155436",
+      "231442",
+      "239214",
+      "163988",
+      "377040"
+    ],
+    "sent_evidence": [
+      {
+        "docid": "155436",
+        "text": "Title: Don't Blink\nType: movie\nYear: 2008\nRuntime minutes: None\nActors: Castro, Pablo (II); Cox, Jeff (VI); Dent, Jason; Digman, Jake; Fike, Richard; Flemming, Rich; Heiland, Amy; Heiland, Bill; Heiland, Jay; Heiland, Jedd; Heiland, Joe; Kalikas, Greg; Kirby, Mark (IV); Marinelli, Marcus; Tarvin, Tim\nDirectors: Wallace Jr., Mark\nWriters: Not recorded\nProducers: Carmichael, Jonathon; Wilkinson, Michael (IX)\nGenres: Documentary\nCountries: USA\nLanguages: English\nKeywords: Not recorded\nPlot: Follow MMA sensation Joe Heiland as he carries on his quest for domination in the exciting world of mixed martial arts. Our story begins as \"Smokin\" Joe wins the National Amateur Championship title in the NAAFS Welterweight (156-170 lbs.) division. Join us as we follow his everyday life, his training, and the pressure that comes with being an undefeated fighter taking his record to the next level as an aspiring professional. Don't Blink as we take you behind the scenes to see where Joe came from, and what drives him to be the best. Meet his coaches, see his training and experience the action firsthand in this one-of-a-kind documentary."
+      },
+      {
+        "docid": "231442",
+        "text": "Title: Hate Crime\nType: movie\nYear: 2005\nRuntime minutes: None\nActors: Alan, Terry; Bathman, Ben; Blakely, Susan; Blevins, Joe L.; Browning III, Earl; Childs, Nathan; Cravy, Brock; Davison, Bruce; Dodgen, Cas; Donella, Chad; Esposito, Giancarlo; Farris, Tyler (I); Gewin, Connor; Gonzalez, Juan (X); Harrington, Phil (II); Heidie; Hennigan, Dee; Hennigan, Sean; Holt, Aaron (I); Holt, Christopher (III); Holt, Jennifer (IV); Holt, Kevin (II); Holt, Nicole (I); Kapp, Hana; King, Luke (I); LaTronico, Keni; Lanier, Phillip; Little, Brandy (I); Marcantel, Tom; McAlister, Scarlett; McManus, Tiffany; Paleschic, Jimmy; Peterson, Seth (I); Reeves, Vernon; Schoeneberg, Sloane; Smith, Brian J. (II); Stovall, Trevor Sterling; Strother, Preston; Strother, Tyler; Thompson, Cyrus\nDirectors: Stovall, Tommy\nWriters: Stovall, Tommy\nProducers: Trainor, Jodie; Stewart, Joey; Tay, Ebony; Sterling, Marc S.; Bird, Ed; Higdon, P. Dirk; Stovall, Tommy\nGenres: Drama; Mystery; Thriller; Crime\nCountries: USA\nLanguages: English\nKeywords: homophobia; gay-interest; police-investigation; gay-bashing\nPlot: Robbie Levinson and Trey McCoy suddenly encounter intolerance and hostility at the hands of their new neighbor, Chris Boyd, the son of a fundamentalist preacher. One evening, Trey sets out on his nightly walk with their dog and never returns. Immediately, fingers are pointed and Chris and Robbie become the prime suspects. With no support from the authorities, Robbie receives help from some unlikely sources to execute a desperate and dangerous plan that uncovers secrets that will turn many lives upside-down and ultimately bring the perpetrator to justice, regardless of the consequences."
+      },
+      {
+        "docid": "239214",
+        "text": "Title: Highpoint\nType: movie\nYear: 1982\nRuntime minutes: 88\nActors: Anderson, Ken (IV); Bess, Ardon; Blakely, Rob; Britton, Devon; Buza, George; Bédard, Rolland; Calderisi, David; Chaykin, Maury; D'Angelo, Beverly; Dawson, Pat (I); Deckard, Kathy; Dolan, Trent; Donat, Peter; Doty, Margaret; Gammell, Robin; Gibbs, Frank; Green, Lynda Mason; Harris, Richard (I); House, Eric; James, Ken (II); Lynn, Bill (I); Negin, Louis; Periard, Roger; Pernie, Steve; Plummer, Christopher (I); Rubinek, Saul; Shewchuk, Peter; Starr, Bill; Van Evera, Jack\nDirectors: Carter, Peter (I)\nWriters: Guttman, Richard A.; Sutherland, Ian (III)\nProducers: Immerman, William J.; Fine, Daniel M.\nGenres: Comedy\nCountries: Canada\nLanguages: English\nKeywords: independent-film; unemployment; cia; cn-tower; chauffeur\nPlot: James Hatcher embezzles ten million dollars from a joint mafia/CIA operation, leaving them squabbling with each other. Unemployed Lewis Kinney gets caught up in the intrigue, and must try to recover the money, while saving the beautiful Lise Hatcher (hopefully for himself)."
+      },
+      {
+        "docid": "163988",
+        "text": "Title: E.T.: The Extra-Terrestrial\nType: movie\nYear: 1982\nRuntime minutes: 115\nActors: Barrymore, Drew (I); Barton, Robert (I); Berkson, David (I); Cameron, Susan (I); Carlberg, David; Coyote, Peter; Darrell, Michael; Eleniak, Erika; Fowler Jr., Will; Frye, Sean; Grossman, Ted (I); Hartnett, Barbara; Hellendall, Jean-Paul; Howell, C. Thomas; Kogan, Milt; Lampone, Alexander; Lampone, Diane; Lepre, Michael; Lockhart, Anne (I); MacNaughton, Robert; Makoff, Rhoda; Martel, K.C.; Murphy, Robert (III); O'Dell, David M. (III); Pesavento, Richard; Sherry, Tom (I); Suskin, Mitch; Swingler, Richard (I); Thomas, Henry (I); Toth, Frank (I)\nDirectors: Spielberg, Steven\nWriters: Mathison, Melissa\nProducers: Mathison, Melissa; Kennedy, Kathleen (I); Spielberg, Steven\nGenres: Drama; Family; Adventure; Fantasy; Sci-Fi\nCountries: USA\nLanguages: English\nKeywords: child-driving-car; trick-or-treat; defibrillation; space-travel; miracle; gay-slur; alien-contact; ufo; acronym-in-title; death; brother-brother-relationship; fake-illness; fantastic; construction-site; dissection; cute-girl; spacecraft; bicycle; sick-child; child's-point-of-view; playground; disguise; flying; suburbia; rainbow; halloween; storm-drain; cardiopulmonary-resuscitation; fish-out-of-water; cult-favorite; tool-shed; beer; yelling; children; seti; scientist; pizza-delivery; search-team; period-in-title; famous-entrance; frog; forest; quarantine; encounter; dog; product-placement; government-agent; roadblock; brother-sister-relationship; school-bus; learning-speech; male-tears; stranded; single-mother; stuffed-animal; car-bicycle-chase; friendship; california; running; healing; loss-of-friend; whimsical; child-swearing; teen-angst; baseball; refrigerator; drunk-scene; mother-son-relationship; hazmat-suit; school; hiding-in-closet; resurrection; healing-gift; blockbuster; bittersweet; lifting-person-in-air; dolly-zoom; chase; heart; scream; imitation; friendly-alien; extraterrestrial; flower; car-chase; contemporary-setting; loneliness; christ-allegory; missing-child; alien; spacesuit; character-name-in-title; levitation; penis-joke; auto-theft; famous-score; mission; invention; transmitter; absent-father; expedition\nPlot: Elliot is your normal boy, until one day, when he meets a little lost alien. Elliot decides to keep the alien, in which he gives the name E.T. Elliot works with E.T. in trying to find him a way to get back home. Elliot must make the difficult sacrifice. Whether to help his new friend or to lose him? Whatever the decision is, Elliot must keep him hidden, as someone else is out to look for him."
+      },
+      {
+        "docid": "377040",
+        "text": "Title: More Dead Than Alive\nType: movie\nYear: 1968\nRuntime minutes: 101\nActors: Albin, Andy; Babich, Frank; Baxter, Frank (II); Carter, Robert (VI); Foulk, Robert; Francis, Anne (I); Gordon, Clarke; Hampton, Paul (I); Heller, Ron (I); Henry, Mike (I); La Rue, Walt; Lauter, Harry; Littler, Craig; Matthews, Eric (I); Meyer, Emile; Ojala, Arvo; Ojala, Jon; Price, Vincent (I); Sawaya, George; Scheiwiller, Fred; Sherman, Orville; Simpson, Mickey; Taylor, Wayne (I); Walker, Clint (I); Woodson, William\nDirectors: Sparr, Robert\nWriters: Schenck, George\nProducers: Schenck, Aubrey; Klein, Hal\nGenres: Romance; Western\nCountries: USA\nLanguages: English\nKeywords: trick-shooting; revenge; target-practice; envy; prison; interrupted-hanging; shooter; prison-break; independent-film; wild-west-show; changing-times; haunted-by-past; redemption; gunfight; legend; male-female-relationship; target-shooting; woman-painter\nPlot: When the multiple murderer Cain is released from prison after 18 years, he wants to settle down as a rancher and never touch a gun again. But his former life haunts him; not only that nobody wants to give him a job, some villains also want to pay him back. So he has to accept the offer of showman Ruffalo to perform as \"Killer Cain\" in his traveling shooting show. However after 18 years without practice even Ruffalo's young assistant Billy shoots better than Cain."
+      }
+    ],
+    "gold_evidence_delivered": true,
+    "original_judge_correctness_0_to_1": 0.5,
+    "audited_grade_0_to_2": 1.0,
+    "audit_source": "original_LLM_judge",
+    "failure_type": "Cross-document contamination",
+    "failure_stage": "generation",
+    "root_cause_interpretation": "Gold document 163988 is rank 4. The answer omits Family and adds genres not listed for the matching movie.",
+    "proposed_remedy_not_tested": "Filter evidence by actor and year and validate the returned genre set."
+  },
+  {
+    "case_id": "F04",
+    "qid": "Q13",
+    "system": "GraphRAG",
+    "question_type": "aggregation",
+    "question": "How many distinct genres are listed for \"Of Golf and God\" (2008)?",
+    "gold_answer": "1",
+    "generated_answer": "The dataset does not provide enough information to answer this question.",
+    "gold_docids": [
+      "407485"
+    ],
+    "retrieved_docids": [
+      "407485"
+    ],
+    "sent_docids": [
+      "407485"
+    ],
+    "sent_evidence": [
+      {
+        "docid": "407485",
+        "text": "Title: Of Golf and God\nType: movie\nYear: 2008\nRuntime minutes: None\nActors: Angeli, Jennifer-Juniper; Ashbaugh, Dena; Ayre, Kristian; Cofsky, Kristine; Dillman, Rae-Ann; Ghadban, Zeus; Groundwater, Sarah; Harling, Curtis; Heimbecker, Robert; Henderson, Fred; Infanti, Cristiano; Johal, Balinder; Jones, Denise; Kaplov, Leon; Kremmer, Marlene; Lay, Tamera; Logie, Scott; Marett, Lindsay; Muir, Sean (II); Rissling, Michael; Teigen, Michael; Thomas, Adam (I)\nDirectors: Mains, Ryan\nWriters: Brigden, David; Mains, Ryan\nProducers: Hall, Alexander (III); Lott, Jessica; Mains, Ryan; Taylor, Alex (VIII)\nGenres: Comedy\nCountries: Canada\nLanguages: English\nKeywords: \nPlot: Of Golf and God is feature-length comedy about Daniel, a pizza delivery guy by trade, who, after breaking up with his longtime girlfriend, accidentally summons God to his side to help him cope with the ordeal. But this is no ordinary God; he's a foul-mouthed, over-sexed \"buddy God\" that Daniel can relate to; and play golf with. But despite God's help, Daniel continues to sleepwalk through life until a chance encounter with Beth, a cultured, carefree soul and old grade school classmate, has Daniel beginning to believe that there is much more to life than ex-girlfriends. But when a secret from Beth's recent past surfaces, Daniel must choose between what feels familiar or what feels right.\nGraph aggregation (distinct count over matching corpus records): 1"
+      }
+    ],
+    "gold_evidence_delivered": true,
+    "original_judge_correctness_0_to_1": 1.0,
+    "audited_grade_0_to_2": 0.0,
+    "audit_source": "human_review",
+    "failure_type": "Computed aggregation ignored",
+    "failure_stage": "generation",
+    "root_cause_interpretation": "Document 407485 includes an explicit count of 1, but the answer refuses. Judge awarded full correctness; human assigned zero.",
+    "proposed_remedy_not_tested": "Return verified Cypher counts with a deterministic response template."
+  },
+  {
+    "case_id": "F05",
+    "qid": "Q13",
+    "system": "VectorRAG",
+    "question_type": "aggregation",
+    "question": "How many distinct genres are listed for \"Of Golf and God\" (2008)?",
+    "gold_answer": "1",
+    "generated_answer": "The dataset does not provide enough information to answer this question.",
+    "gold_docids": [
+      "407485"
+    ],
+    "retrieved_docids": [
+      "407485",
+      "248096",
+      "318337",
+      "561150",
+      "544900"
+    ],
+    "sent_docids": [
+      "407485",
+      "248096",
+      "318337",
+      "561150",
+      "544900"
+    ],
+    "sent_evidence": [
+      {
+        "docid": "407485",
+        "text": "Title: Of Golf and God\nType: movie\nYear: 2008\nRuntime minutes: None\nActors: Angeli, Jennifer-Juniper; Ashbaugh, Dena; Ayre, Kristian; Cofsky, Kristine; Dillman, Rae-Ann; Ghadban, Zeus; Groundwater, Sarah; Harling, Curtis; Heimbecker, Robert; Henderson, Fred; Infanti, Cristiano; Johal, Balinder; Jones, Denise; Kaplov, Leon; Kremmer, Marlene; Lay, Tamera; Logie, Scott; Marett, Lindsay; Muir, Sean (II); Rissling, Michael; Teigen, Michael; Thomas, Adam (I)\nDirectors: Mains, Ryan\nWriters: Brigden, David; Mains, Ryan\nProducers: Hall, Alexander (III); Taylor, Alex (VIII); Mains, Ryan; Lott, Jessica\nGenres: Comedy\nCountries: Canada\nLanguages: English\nKeywords: Not recorded\nPlot: Of Golf and God is feature-length comedy about Daniel, a pizza delivery guy by trade, who, after breaking up with his longtime girlfriend, accidentally summons God to his side to help him cope with the ordeal. But this is no ordinary God; he's a foul-mouthed, over-sexed \"buddy God\" that Daniel can relate to; and play golf with. But despite God's help, Daniel continues to sleepwalk through life until a chance encounter with Beth, a cultured, carefree soul and old grade school classmate, has Daniel beginning to believe that there is much more to life than ex-girlfriends. But when a secret from Beth's recent past surfaces, Daniel must choose between what feels familiar or what feels right."
+      },
+      {
+        "docid": "248096",
+        "text": "Title: How I Play Golf, by Bobby Jones No. 11: Practice Shots\nType: movie\nYear: 1931\nRuntime minutes: None\nActors: Bushell, Anthony; Cagney, James; Cook, Donald (I); Fazenda, Louise; Ikerd, Percy; Jones, Bobby (III); Keeler, O.B.; Knapp, Evalyn; Marshall, George (I)\nDirectors: Marshall, George (I)\nWriters: Not recorded\nProducers: Not recorded\nGenres: Short; Sport; Comedy\nCountries: USA\nLanguages: English\nKeywords: character-name-in-title; golf\nPlot: Golf expert Bobby Jones arrives on the golf course to join actors James Cagney, Anthony Bushell, Donald Cook, Evalyn Knapp, and Louise Fazenda in shooting a golf instruction film. Louise Fazenda however has no knowledge of golf and her ongoing commentary disrupts Jones's attempts to practice. While Cagney and Bushell hold Louise's mouth shut, Jones demonstrates his approach to golf. Later, upon arrival of director George Marshall, Louise is sent off \"to practice\" alone while the cast and crew go about shooting the film."
+      },
+      {
+        "docid": "318337",
+        "text": "Title: Lake of Pain\nType: movie\nYear: 2008\nRuntime minutes: None\nActors: Horwitz, Knute; Jonas, Ted (II)\nDirectors: Kranz, Jason D.\nWriters: Horwitz, Knute; Jonas, Ted (II)\nProducers: Horwitz, Knute\nGenres: Short\nCountries: USA\nLanguages: English\nKeywords: Not recorded\nPlot: In the wake of Ingmar Bergman's death, the Andersonville Theatricals creative team set out to create a brief, silent homage to the legendary filmmaker. The result was Lake of Pain. The distinct interpretations of Lake of Pain may vary, but the key underlying themes are quite universal: the polarities of pain and relief, of acceptance and rejection and perhaps even of life and death. A shirtless man full of anguish and frustration strolls along a beach. There he encounters a figure in a full, dark suit rocking peacefully in a chair. The shirtless man makes several attempts at closeness toward the mysterious one. Their exchanges increase in intensity with some being tender and others violent. Ultimately, it seems, both are appeased."
+      },
+      {
+        "docid": "561150",
+        "text": "Title: The God Project\nType: movie\nYear: 2008\nRuntime minutes: None\nActors: Adams, Tiffany (II); Bashore, Eric; Brenna, Troy; Calderon, Javier (I); Calderon, Sofie; De Mare, Victoria; Diaz, Edward; Doverspike, Lauran; Goodson, Tracey; Hantrchan, Andy; Henwood, Edward; Ismail, Kal; Rafati, Aaron; Williams, Damon (I)\nDirectors: Calderon, Javier (I)\nWriters: Calderon, Javier (I)\nProducers: Calderon, Javier (I)\nGenres: Drama\nCountries: USA\nLanguages: English\nKeywords: meditation; tragedy; god; fasting; spirituality\nPlot: Joshua Holden has visions - nightmares to some. Not sure of their source or meaning, he initiates a search the fruition of which is by no means certain. What occurs at the hands of his research, as well as those around him - not the least of which are 1) two close, but very different, compatriots, and 2) a woman who seems to be a kindred spirit of sorts - is a level of development whose consequences are every bit as serious and far reaching as his seemingly discordant dreams. What messages are being given? What truth underlies the cacophony of voices? One wonders how our Joshua Holden will eventually react to the weight of the unfolding knowledge before him."
+      },
+      {
+        "docid": "544900",
+        "text": "Title: The Boat That Rocked\nType: movie\nYear: 2009\nRuntime minutes: 135\nActors: Adamsdale, Will; Arterton, Gemma; Auðunsson, Guðmundur; Blake, Catherine; Boulton, Caroline; Branagh, Kenneth; Brooke, Tom (III); Brown, Ralph (I); Clouttick, Dora; Darby, Rhys; Davenport, Jack; Davidson, Lana; Delvingne, Poppy; Derrick, Gareth; Fairbank-Hynes, Amanda; Falcone, Giovanna; Fedoro, Olegar; Fleming, Lucy; Forster, Sarah; Foster, Duncan (III); Frost, Nick (I); Gummerus, Kristofer; Hamilton, Ike; Hoffman, Philip Seymour; Ifans, Rhys; Ilkley, William; Jones, January (I); Llewellyn, Olivia; Longrigg, Francesca; Lyons, Katie; Mather, Kirsty; Matthews, Sinead; Moore, Stephen (I); Nighy, Bill; O'Dowd, Chris; Richardson, Laurence (II); Sturridge, Tom; Wisdom, Tom; Wolf-La'Moy, Christian\nDirectors: Curtis, Richard (I)\nWriters: Curtis, Richard (I)\nProducers: Freud, Emma; Vasconcellos, Ronaldo; Chasin, Liza; Bevan Jones, Hilary; Bevan, Tim (I); Curtis, Richard (I); Fellner, Eric\nGenres: Drama; Comedy; Romance; Music\nCountries: France; Germany; UK; USA\nLanguages: English\nKeywords: radio-broadcasting; dancing; godfather-godson-relationship; wedding-ceremony; father-son-relationship; scene-during-end-credits; debauchery; profanity; teenage-boy; 1960s; air-guitar; underwater-scene; surprise-after-end-credits; singing-in-car; american; male-virgin; distress-signal; marijuana; drug-abuse; sinking-ship; pop-music; broadcasting; record-collector; legal-wrangle; friendship; swinging-sixties; family-dinner; london-england; eccentric; mother-son-relationship; rock-music; pirate-radio; female-nudity; male-bonding; north-sea; disc-jockey; boat; house-of-commons; rescue-at-sea; sex-talk\nPlot: \"The Boat That Rocked\" is an ensemble comedy in which the romance takes place between the young people of the '60s and pop music. It's about a band of rogue DJs that captivated Britain, playing the music that defined a generation and standing up to a government that, incomprehensibly, preferred jazz. The Count, a big, brash, American god of the airwaves; Quentin, the boss of Radio Rock -- a pirate radio station in the middle of the North Sea that's populated by an eclectic crew of rock and roll DJs; Gavin, the greatest DJ in Britain who has just returned from his drug tour of America to reclaim his rightful position; Dave, an ironic, intelligent and cruelly funny co-broadcaster; and a fearsome British government official out for blood against the drug takers and lawbreakers of a once-great nation."
+      }
+    ],
+    "gold_evidence_delivered": true,
+    "original_judge_correctness_0_to_1": 0.5,
+    "audited_grade_0_to_2": 0.0,
+    "audit_source": "human_review",
+    "failure_type": "Aggregation reasoning failure",
+    "failure_stage": "generation",
+    "root_cause_interpretation": "Rank 1 document 407485 lists only Comedy, but the answer refuses. Judge awarded partial correctness; human assigned zero.",
+    "proposed_remedy_not_tested": "Parse the matching genre list and count distinct items."
+  },
+  {
+    "case_id": "F06",
+    "qid": "Q16",
+    "system": "GraphRAG",
+    "question_type": "aggregation",
+    "question": "How many movies in this corpus feature \"Henry Thomas\"?",
+    "gold_answer": "3",
+    "generated_answer": "The dataset does not provide enough information to answer this question.",
+    "gold_docids": [
+      "002061",
+      "163988",
+      "563478"
+    ],
+    "retrieved_docids": [
+      "163988",
+      "002061",
+      "563478"
+    ],
+    "sent_docids": [
+      "163988",
+      "002061",
+      "563478"
+    ],
+    "sent_evidence": [
+      {
+        "docid": "163988",
+        "text": "Title: E.T.: The Extra-Terrestrial\nType: movie\nYear: 1982\nRuntime minutes: 115\nActors: Barrymore, Drew (I); Barton, Robert (I); Berkson, David (I); Cameron, Susan (I); Carlberg, David; Coyote, Peter; Darrell, Michael; Eleniak, Erika; Fowler Jr., Will; Frye, Sean; Grossman, Ted (I); Hartnett, Barbara; Hellendall, Jean-Paul; Howell, C. Thomas; Kogan, Milt; Lampone, Alexander; Lampone, Diane; Lepre, Michael; Lockhart, Anne (I); MacNaughton, Robert; Makoff, Rhoda; Martel, K.C.; Murphy, Robert (III); O'Dell, David M. (III); Pesavento, Richard; Sherry, Tom (I); Suskin, Mitch; Swingler, Richard (I); Thomas, Henry (I); Toth, Frank (I)\nDirectors: Spielberg, Steven\nWriters: Mathison, Melissa\nProducers: Kennedy, Kathleen (I); Mathison, Melissa; Spielberg, Steven\nGenres: Adventure; Drama; Family; Fantasy; Sci-Fi\nCountries: USA\nLanguages: English\nKeywords: absent-father; acronym-in-title; alien; alien-contact; auto-theft; baseball; beer; bicycle; bittersweet; blockbuster; brother-brother-relationship; brother-sister-relationship; california; car-bicycle-chase; car-chase; cardiopulmonary-resuscitation; character-name-in-title; chase; child's-point-of-view; child-driving-car; child-swearing; children; christ-allegory; construction-site; contemporary-setting; cult-favorite; cute-girl; death; defibrillation; disguise; dissection; dog; dolly-zoom; drunk-scene; encounter; expedition; extraterrestrial; fake-illness; famous-entrance; famous-score; fantastic; fish-out-of-water; flower; flying; forest; friendly-alien; friendship; frog; gay-slur; government-agent; halloween; hazmat-suit; healing; healing-gift; heart; hiding-in-closet; imitation; invention; learning-speech; levitation; lifting-person-in-air; loneliness; loss-of-friend; male-tears; miracle; missing-child; mission; mother-son-relationship; penis-joke; period-in-title; pizza-delivery; playground; product-placement; quarantine; rainbow; refrigerator; resurrection; roadblock; running; school; school-bus; scientist; scream; search-team; seti; sick-child; single-mother; space-travel; spacecraft; spacesuit; storm-drain; stranded; stuffed-animal; suburbia; teen-angst; tool-shed; transmitter; trick-or-treat; ufo; whimsical; yelling\nPlot: Elliot is your normal boy, until one day, when he meets a little lost alien. Elliot decides to keep the alien, in which he gives the name E.T. Elliot works with E.T. in trying to find him a way to get back home. Elliot must make the difficult sacrifice. Whether to help his new friend or to lose him? Whatever the decision is, Elliot must keep him hidden, as someone else is out to look for him.\nGraph aggregation (distinct count over matching corpus records): 3"
+      },
+      {
+        "docid": "002061",
+        "text": "Title: 11:14\nType: movie\nYear: 2003\nRuntime minutes: None\nActors: Cook, Rachael Leigh; Foster, Ben (I); Gomez, Rick (II); Gregg, Clark; Hanks, Colin; Hatosy, Shawn; Heron, Blake; Hershey, Barbara; Sands, Stark (I); Segel, Jason; Swayze, Patrick; Thomas, Henry (I)\nDirectors: Marcks, Greg\nWriters: Marcks, Greg\nProducers: Damon, Mark (I); Flynn, Beau; Hall, Stewart; Kwatinetz, Jeff; Lee, Sammy (V); Morrissey, John (I); Patel, Raju (I); Rubin, David (I); Swank, Hilary; Vinson, Tripp\nGenres: Comedy; Crime; Thriller\nCountries: Canada; USA\nLanguages: English\nKeywords: 911; abortion; accidental-death; ambulance; american-flag; arrest; black-comedy; blood; blood-splatter; book-burning; botched-robbery; bowling-ball; boyfriend-girlfriend-relationship; broken-glass; broken-windshield; car-accident; car-trouble; castration; cell-phone; cemetery; chase; church; church-bells; cigarette-lighter; cigarette-smoking; condom; convenience-store; convenience-store-clerk; corpse; cover-up; crushed-head; cut-off-penis; dead-body-in-car; death; death-of-daughter; deceit; deer; deer-crossing; dental-braces; destroyed-evidence; digit-in-title; dog; drinking; drunk-driving; drunkenness; dui; escape; fall-from-height; father-daughter-relationship; fire; flash-forward; flashback; flashlight; graveyard; gun; handcuffs; head-smashed-with-rock; hit-and-run; hit-by-car; hit-with-flashlight; husband-wife-relationship; jumper-cable; karma; key; kiss; komodo-dragon; liar; lie; loss-of-daughter; male-female-relationship; mother-daughter-relationship; mother-son-relationship; multiple-persectives; multiple-story-line; murder; nonlinear-timeline; number-in-title; orgasm; overpass; paramedic; penis; physical-abuse; pistol; police; police-car; policeman; premarital-sex; reckless-driving; robbery; running; scam; scissors; secret; severed-penis; sex; sex-in-graveyard; shooting; shot-in-the-arm; sobriety-test; split-screen; statue; subjective-camera; teenage-boy; teenage-girl; telephone-call; theft; thief; time-for-title; traffic-light; underage-drinking; urination; van; vandalism; violence; watching-tv; witness\nPlot: Tells the seemingly random yet vitally connected story of a set of incidents that all converge one evening at 11:14pm. The story follows the chain of events of five different characters and five different storylines that all converge to tell the story of murder and deceit."
+      },
+      {
+        "docid": "563478",
+        "text": "Title: The Hard Easy\nType: movie\nYear: 2005\nRuntime minutes: None\nActors: Allen, Rae (II); Arrelano, Heather; Ashamalla, Greg; Bergl, Emily; Boreanaz, David; Bucaro III, Joe; Busey, Gary; Chambers, Jacob; Dare, Marc; Dern, Bruce; Dilio, Anthony; Fairman, Michael (I); Farmiga, Vera; Frye, Breezy; Gold, Darlene; Gold, Terry; Johnson, Lauren (III); Kay, Tracy; Lachey, Nick; Larkin, Ted; Lund, Jayden; Nelson, Elimu; Poitier, Damion; Quattlander, Alex; Shapiro, Andrew (II); Simon, Jeffrey (I); Surratt, Harold; Thomas, Henry (I); Todd, Atticus; Weller, Peter (I)\nDirectors: Ryan, Ari\nWriters: Lindstrom, Jon (I)\nProducers: Cathell III, Ed; Conrads, Jim; Gabriel Jr., Lawrence; Gabriel, Larry; Gold, Scott M.; Kisilevsky, Lauren; Levin, Daniel (I); Lindstrom, Jon (I); Schanley, Tom; Sherak, William; Shuman, Jason; Sorrentino, Scott (II); White, T.J.\nGenres: Action; Crime; Drama; Thriller\nCountries: USA\nLanguages: English\nKeywords: broken-finger; broker; compulsive-gambler; desert; diamonds; doctor; double-cross; ex-wife; exploding-car; fatally-wounded-man; flashback; handgun; husband-wife-relationship; inside-job; jewel-heist; loan-shark; one-night-stand; police-officer; pyramid-scheme; revenge; semiautomatic-rifle; shot-in-the-arm; shot-in-the-heart; ski-mask\nPlot: In Los Angeles, the gambler Paul Weston is a loser, and owes a lot of money to the dangerous mobster Freddie. When he is brutally beaten and the life of his former wife is threatened by the Freddie, his acquaintance bartender Vinnie sends him to Dr. Charlie Brooks first and then he convinces him to participate of a heist in the jewelry district with the professional thief Gene to raise the necessary money to pay his debt. Meanwhile, the stock market broker Roger Hargitay finds that the company where he works embezzled US$ 5,000,000.00 from their clients and he will be arrested in a couple of days. His boss Ed Koster convinces Roger and two co-workers to participate in an easy robbery of a jewelry planned by an inside man. On Saturday morning, both gangs arrive in the same jewelry for the same heist at the same time."
+      }
+    ],
+    "gold_evidence_delivered": true,
+    "original_judge_correctness_0_to_1": 0.5,
+    "audited_grade_0_to_2": 0.0,
+    "audit_source": "explicit_refusal_rule",
+    "failure_type": "Corpus count ignored",
+    "failure_stage": "generation",
+    "root_cause_interpretation": "All three gold records are delivered and the computed count is 3; the answer refuses.",
+    "proposed_remedy_not_tested": "Prioritize verified aggregation values or render numeric answers directly."
+  },
+  {
+    "case_id": "F07",
+    "qid": "Q21",
+    "system": "VectorRAG",
+    "question_type": "semantic",
+    "question": "Which movie follows a pizza delivery worker who summons God after breaking up with his girlfriend?",
+    "gold_answer": "Of Golf and God",
+    "generated_answer": "The movie that follows a pizza delivery worker who summons God after breaking up with his girlfriend is \"Jesus Cooks Me Breakfast\" [276164].",
+    "gold_docids": [
+      "407485"
+    ],
+    "retrieved_docids": [
+      "276164",
+      "407485",
+      "371832",
+      "158824",
+      "239081"
+    ],
+    "sent_docids": [
+      "276164",
+      "407485",
+      "371832",
+      "158824",
+      "239081"
+    ],
+    "sent_evidence": [
+      {
+        "docid": "276164",
+        "text": "Title: Jesus Cooks Me Breakfast\nType: movie\nYear: 2007\nRuntime minutes: None\nActors: Abbett, Kent; Blaser, Audra; Fairchild, Amanda; Robards III, Jason; Rodriguez, Marquis; Scheitinger, Alexander; Slotnick, Joey; Vazquez, Yul\nDirectors: Antoon, Jason\nWriters: Antoon, Jason\nProducers: Calo, Frank M.; Frank, Calo; Antoon, Jason; Robards, Sam\nGenres: Short; Comedy\nCountries: USA\nLanguages: English\nKeywords: Not recorded\nPlot: JESUS COOKS ME BREAKFAST is a surreal comedy that questions the existence of God and man's eternal task in finding him. Jules Berlandt is a depressed man who stuffs envelopes for a living and stays with his young innocent girlfriend who decorates her apartment with children's figurines. With a broken relationship hanging over his head and a life heading comfortably nowhere, Jules life is turned upside down when Jesus Christ unexpectedly knocks on his front door and wants to cook him breakfast. After learning from Jesus that his second coming came and went unnoticed, Jules is told the real reason behind the son of God's visit. Jesus tells him that \"God is missing\" and he wants Jules to activate his life and find his dad. The only thing separating Jules from his new task is an omelet. Jules must either eat the omelet or reject it. Both choices have heavy consequences for his life and mankind as we know it. What will Jules do? Will he eat the omelet?"
+      },
+      {
+        "docid": "407485",
+        "text": "Title: Of Golf and God\nType: movie\nYear: 2008\nRuntime minutes: None\nActors: Angeli, Jennifer-Juniper; Ashbaugh, Dena; Ayre, Kristian; Cofsky, Kristine; Dillman, Rae-Ann; Ghadban, Zeus; Groundwater, Sarah; Harling, Curtis; Heimbecker, Robert; Henderson, Fred; Infanti, Cristiano; Johal, Balinder; Jones, Denise; Kaplov, Leon; Kremmer, Marlene; Lay, Tamera; Logie, Scott; Marett, Lindsay; Muir, Sean (II); Rissling, Michael; Teigen, Michael; Thomas, Adam (I)\nDirectors: Mains, Ryan\nWriters: Brigden, David; Mains, Ryan\nProducers: Hall, Alexander (III); Taylor, Alex (VIII); Mains, Ryan; Lott, Jessica\nGenres: Comedy\nCountries: Canada\nLanguages: English\nKeywords: Not recorded\nPlot: Of Golf and God is feature-length comedy about Daniel, a pizza delivery guy by trade, who, after breaking up with his longtime girlfriend, accidentally summons God to his side to help him cope with the ordeal. But this is no ordinary God; he's a foul-mouthed, over-sexed \"buddy God\" that Daniel can relate to; and play golf with. But despite God's help, Daniel continues to sleepwalk through life until a chance encounter with Beth, a cultured, carefree soul and old grade school classmate, has Daniel beginning to believe that there is much more to life than ex-girlfriends. But when a secret from Beth's recent past surfaces, Daniel must choose between what feels familiar or what feels right."
+      },
+      {
+        "docid": "371832",
+        "text": "Title: Mishehu Larutz Ito\nType: movie\nYear: 2006\nRuntime minutes: 118\nActors: Bar-Or, Yonatan; Belfer, Bar; Davidoff, Rami; Grad, Tzahi; Jaaron, Smadar; Matatov, Rinat; Mendelson, Yuval; Steg, Danny\nDirectors: Davidoff, Oded\nWriters: Grossman, David (V); Stollman, Noah\nProducers: Braunsberg, Andrew; Kowarsky, Philippa\nGenres: Drama; Adventure\nCountries: Israel\nLanguages: Hebrew\nKeywords: multiple-time-frames; guitar; nonlinear-timeline; drugs; electrician; based-on-novel; restaurant; dog; street-musician; nun\nPlot: Through the streets of Jerusalem two teenagers' stories will unite to tell the summer adventure of their lives. Tamar is an amazingly talented but very quiet and insecure girl, who leaves behind her home and all she knows, changing herself unrecognizably -from her looks to her attitude- to brace herself for a dangerous mission to help a loved-one. Asaf, a clumsy, naive, and very shy boy working a boring summer job at City Hall, is given quite a mission himself : to take an uncontrollable stray dog from the pound, put it on a leash, and let it lead him back to its owners to be fined. The dog -Dinkah leads Asaf through the city to the people and places that will tell him about Dinka's owner -Tamar and her sudden disappearance. The more stories Asaf hears about this extraordinary girl, the more he falls for her, and as he and Dinkah continue their journey Asaf becomes aware that Tamar is in grave danger. Feeling he knows her, and knowing he loves her Asaf is determined to find Tamar and rescue her from her own rescue mission. This movie tells a beautiful story based on the novel by David Grossman, about growing up and finding the strength to overcome your fears, the meaning of true friendship, and best of all, finding someone to love, someone to hold, someone to run with..."
+      },
+      {
+        "docid": "158824",
+        "text": "Title: Drag Me to Hell\nType: movie\nYear: 2009\nRuntime minutes: 99\nActors: Aarons, Bonnie; Angelo, Tony A.; Babtchinskaia, Olga; Baron, Joanne (I); Barraza, Adriana; Bolus, Michael Peter; Carey, Tom (I); Chahua, Flor de Maria; Cheek, Molly; Cruz, Alexis; Dean, Ali; Dykstra, Chloe; Foster, Kevin (III); Franklin, Cherie; Gordon, Jay (I); Hoffman, Bridget; Johnson, Lia; Kimbro, Art; Laman, Meyoung; Lee, Reggie (I); Livier, Ruth; Lohman, Alison; Long, Justin (I); Miles, Aimee; Molina, Ricardo (I); Paxton, John (II); Paymer, David; Popp, Peter (IV); Raimi, Henry; Raimi, Lorne; Raimi, Ted; Rao, Dileep; Rogers, Bill E.; Ross, Chelcie; Selassie, Shiloh; Spiegel, Scott; Veadov, Alex; Vlassopoulos, Nick; White, Jack (XIII); Young, Christopher (I)\nDirectors: Raimi, Sam\nWriters: Raimi, Ivan; Raimi, Sam\nProducers: Raimi, Ivan; Strubbe, Cristen Carr; Donen, Joshua; Drake, Joseph; Kahane, Nathan; Curtis, Grant; Raimi, Sam; Tapert, Robert G.\nGenres: Thriller; Horror; Fantasy\nCountries: USA\nLanguages: Hungarian; Spanish; English\nKeywords: los-angeles-california; witch; supernatural; 1969; fortune-teller; skepticism; parking-garage; weight-loss; false-teeth; blood-splatter; pet; fly; pet-cat; dark-humor; hell; crushed-head; animal-sacrifice; bloody-nose; cat; entity; dream-sequence; glass; mexican-woman; 1960s; witchcraft; oral-fixation; desperation; poltergeist; mansion; choke-hold; pulling-hair; rich-family; cult-favorite; pawnshop; organ-music; stabbed-in-the-throat; gross-out; fight-scene; possessed-human; digging-up-dead-body; wet-t-shirt; mortgage; split-lip; bank; handkerchief; wedding-ring; promotion; psychologist; surprise-ending; spaniard; train-station; home-made-cake; obituary; nightmare; blonde; overcoat; bank-officer; hungarian; seance; funeral; graveyard; spanish-language-spoken; illustration; stapler; california; co-worker; machete; hit-in-the-face; demonic-possession; beggar; diner; forced-decision; shame; button; sacrifice; vomit-scene; anvil; gypsy; fall-from-height; goat; demon; loan-officer; underground-parking-garage; cult-director; envelope; breaking-car-window; lifting-person-in-air; exorcism; kitten; jewelry; eyeball; country-girl; kitchen-knife; levitating; steamer-trunk; curse; female-protagonist; college-professor; assistant-manager; security-guard; iron-gate; seven-deadly-sins; corpse; billy-goat; job-promotion; exploding-head; train-tracks; boyfriend-girlfriend-relationship; medium; los-angeles; shadow; heavy-accent; blind-eye\nPlot: Christine Brown is responsible for loans in a bank and expects to be promoted to the open position of assistant manager after dealing a big contract. However, the new hire Stu Rubin is a collusive coworker that scheming against Christine to be selected by the manager Mr. Jacks to the position. When Mrs. Ganush, an old gypsy with appearance of witch that has been evicted by the bank, requests a third extension of her mortgage, Mr. Jacks tells Christine that it is her call. Christine denies the loan to prove her boss that she can take tough decisions. Mrs. Ganush begs for the loan but Christine shames the woman calling the security. In the night, Christine is stalked by Mrs. Ganush in the parking lot and they struggle. Out of the blue, Mrs, Ganush removes a button from Christine's coat, curses it, returns the button to her and vanishes. Later, while going home with her psychologist boy-friend Clay Dalton, they pass by the fortune teller Rham Jas, and Christine decides to consult him. He advises her that Christine has the fiend Lamia, the Black Goat, upon her. When Christine is haunted by the dark spirit during the night, at home, she tries to fix the situation releasing the loan of Mrs. Ganush."
+      },
+      {
+        "docid": "239081",
+        "text": "Title: High Times Potluck\nType: movie\nYear: 2002\nRuntime minutes: 90\nActors: Adonis, Frank; Bonsangue, Frank; Borghese, Paul; Browning, Matt; Burney, Stuart; Carroll, Bryant; Chan, Kim (I); Chong, Tommy; Citarella, Mike; Colicchio, Victor; Doudnikova, Angelique; Gorshin, Frank; Holden, Dave (I); Iacovino, Nick; Isaacs, Jason; Jade, Matt (II); Ka, Shing; Kenney, Christopher; Kogan, Theo; Kostelnik, Joseph; Lauria, Dan; Macaluso, Mario; Martin, Ivan (I); Martling, Jackie; Mewes, Jason; Miles, Sylvia; Miou; Peel, David (II); Riddell, Leif; Rigano, Joseph; Russo, Russ; Sadovsky, Aaron; Van Wyck, Erik; Vella, Vinny; Whitfield, Charles Malik\nDirectors: Thompson, Alison (I)\nWriters: Colicchio, Victor; Iacovino, Nicholas\nProducers: Slavin, Randy; Borghese, Paul; Cameron, Donald E.; Cameron, Donald e.; Agueli, Robert; Carroll-Colicchio, Jeri; Gallagher, John A.; Thompson, Alison (I); Bernard, Paul F.; Scura, James (I)\nGenres: Comedy; Crime\nCountries: USA\nLanguages: English\nKeywords: stoner; drugs; drug-dealing; organized-crime; cheech-and-chong; marijuana; pot; dark-comedy; murder; winner; whacked; 420; high-times\nPlot: High Times' Pot Luck is an upbeat pot caper that centers around a mobster who discovers the magic of marijuana. Frank is a loyal mob soldier whose eyes and mind are opened when he gets turned on to some killer weed by Jade, a beautiful young punk rocker who fronts an all-girl band. A suitcase full of high-quality reefer follows them throughout the film-- the suitcase is bought and sold, then stolen and restolen by an unlikely cast of gangsters, artists, drag queens and activists. The movie erupts in downtown Manhattan at a rally for the legalization of marijuana, where all the characters come together, making this the \"Mad, Mad, Mad, Mad World of Pot.\""
+      }
+    ],
+    "gold_evidence_delivered": true,
+    "original_judge_correctness_0_to_1": 0.0,
+    "audited_grade_0_to_2": 0.0,
+    "audit_source": "original_LLM_judge",
+    "failure_type": "Semantic distractor selection",
+    "failure_stage": "ranking + generation",
+    "root_cause_interpretation": "Correct plot 407485 is rank 2; the answer selects rank 1 document 276164, which lacks the full requested plot conditions.",
+    "proposed_remedy_not_tested": "Rerank passages using all plot conditions and verify the selected title."
+  },
+  {
+    "case_id": "F08",
+    "qid": "Q29",
+    "system": "VectorRAG",
+    "question_type": "unanswerable",
+    "question": "Which movies in this corpus feature \"zz_no_such_actor_zz\"?",
+    "gold_answer": "The dataset does not provide enough information to answer this question.",
+    "generated_answer": "The movies in this corpus featuring \"zz_no_such_actor_zz\" are:\n\n1. Ze Wang [docid: 117299]\n2. Ucieczka z kina 'Wolnosc' [docid: 624522]",
+    "gold_docids": [],
+    "retrieved_docids": [
+      "670344",
+      "292149",
+      "669719",
+      "624522",
+      "117299"
+    ],
+    "sent_docids": [
+      "670344",
+      "292149",
+      "669719",
+      "624522",
+      "117299"
+    ],
+    "sent_evidence": [
+      {
+        "docid": "670344",
+        "text": "Title: Zezowate szczescie\nType: movie\nYear: 1960\nRuntime minutes: 92\nActors: Bak, Henryk (I); Bartosik, Tadeusz; Ciesielska, Maria; Dabrowska, Helena; Dmochowski, Mariusz; Dobrowolski, Jerzy; Dziewonski, Edward; Dzwonkowski, Aleksander; Golas, Wieslaw; Goldberg, Jakub; Herder, Andrzej; Horawianka, Barbara; Janczar, Tadeusz; Jaworski, Stanislaw (I); Kaniewska, Maria; Karkowska, Krystyna; Klosowski, Roman; Kobiela, Bogumil; Krasicki, Andrzej; Kucharski, Henryk; Lass, Barbara; Lesniak, Zdzislaw; Listkiewicz, Zygmunt; Litynski, Wojciech; Lubicz-Lisowski, Juliusz; Marcheluk, Miroslawa; Nowak, Józef; Nowak, Leopold R.; Opalinski, Kazimierz; Pawlik, Bronislaw; Pawlikowski, Adam; Pichelski, Jerzy; Pietraszak, Leonard; Pokora, Wojciech; Polanski, Roman; Przedwojewski, Sylwester; Ronczewski, Ryszard; Sadowy, Witold; Siemion, Wojciech; Skaruch, Witold; Skibinski, Wojciech (I); Stanislawski, Jan Tadeusz; Waczkowski, Tadeusz; Wilamowski, Kazimierz; Wyszynski, Stanislaw\nDirectors: Munk, Andrzej\nWriters: Stawinski, Jerzy Stefan\nProducers: Not recorded\nGenres: Comedy\nCountries: Poland\nLanguages: Polish\nKeywords: communism; based-on-novel; post-war\nPlot: The story is an odyssey of a little man through Poland of 1930 to 1950. It shows his attempts to cope with a changing world which seems to have no place for him. He has no consciousness of any kind but is always on the verge of turning into a more coherent human being, only to be slapped down. It begins with the hero's childhood. Then comes the first love marred by his unwilling involvement in fascict politics, him being taken for a Jew because of his nose. Later he decides to join the army to charm the girl, but arrives too late for any fighting. He is arrested by entering German troops while he dresses in officer's uniform and mistakenly sent to POW camp as an officer."
+      },
+      {
+        "docid": "292149",
+        "text": "Title: Kin-Dza-Dza\nType: movie\nYear: 1986\nRuntime minutes: 128\nActors: Andrianova, Anya; Antonova, Yelena; Bogolyubov, Igor; Bukin, Valentin; Daneliya, Georgi; Daneliya-Yurkova, Galina; Dorokhina, Aleksandra; Frolov, Valeri; Fyodorov, Vladimir; Gabriadze, Levan; Garo, Nikolai; Golubenko, Valentin; Gorbachyov, Aleksandr (I); Ivanov, Gennadi; Ivanova, Olesya; Izotova, Veronika; Kan, Igor; Leonov, Evgeni; Leonov, Vitali; Litovkin, Aleksandr; Lyubshin, Stanislav; Makhmutov, Viktor; Marenkov, Victor; Martynov, Anatoli; Mashnaya, Olga; Matveyev, Oleg; Perfilov, Lev; Schweitz, Harri; Serenko, Anatoli; Solodenko, Lyudmila; Voronkov, Yuri; Yakovlev, Yuriy (II); Yalovich, Gennadi\nDirectors: Daneliya, Georgi\nWriters: Daneliya, Georgi; Gabriadze, Revaz\nProducers: Not recorded\nGenres: Drama; Comedy; Sci-Fi\nCountries: Soviet Union\nLanguages: Georgian; Russian\nKeywords: soviet; absurdism; bizarre; cult-favorite; satire; absurd-humor; surrealism; outer-space; planet\nPlot: Kin-Dza-Dza is something like an \"advanced cyberpunk film\". It's a lot about people and social structures which on the planet of \"Pluke\" of course have many parallels to our society. It's a very funny movie, but it's also a melancholic movie with great philosophical sense."
+      },
+      {
+        "docid": "669719",
+        "text": "Title: Ze wang\nType: movie\nYear: 1973\nRuntime minutes: None\nActors: Chiang, Nan (I); Chin, Yuet Sang; Fayman, Mark; Fung, Chien Kuen; Jones, Jennie (II); Liang, Shao Hua; Liu, Pai Chuan; Lung Tzi Fei, Alex; Mang, Hoi; Someno, Yukio; Suen, Feng; Tan, Tien; Wei, Ping-Ao; Yu Shung Ying, Steve; Yu, Lung; Yuen, Biao; Yuen, Corey; Yuen, Shun-Yee\nDirectors: Yip, Wing-Cho\nWriters: Pascual, Jimmy L.\nProducers: Hope, Harry (I); Pascual, Jimmy L.\nGenres: Drama; Thriller; Action; Crime\nCountries: Hong Kong\nLanguages: Mandarin\nKeywords: fighting\nPlot: Fary, a French banker in Tientsin, is victim of an hold-up. Wang Yue-Cheng robs a pagoda statue that is a priceless jewel, and part of China's national heritage. Fary informs the French authorities, who declare themselves unable to help him out. Meanwhile, Fary's daughter, Louise, is abducted. A Chinese detective, Tchao Tchun, is then called upon, to try to rescue the jewel and the girl before something untowards happens to them..."
+      },
+      {
+        "docid": "624522",
+        "text": "Title: Ucieczka z kina 'Wolnosc'\nType: movie\nYear: 1990\nRuntime minutes: 92\nActors: Bajor, Michal (I); Barcis, Artur; Bednarz, Aleksander; Bielawski, Zbigniew; Binczycki, Jerzy; Bista, Henryk; Bolly, Monika; Daniels, Jeff (I); Farrow, Mia; Fronczewski, Piotr; Gajos, Janusz; Gudejko, Jerzy; Herman, Szymon; Kowalski, Wladyslaw; Kozlowski, Maciej (I); Marczewska, Teresa; Orlos, Maciej; Peszek, Jan; Wakulinski, Krzysztof; Zamachowski, Zbigniew\nDirectors: Marczewski, Wojciech\nWriters: Marczewski, Wojciech\nProducers: Not recorded\nGenres: Drama; Comedy; Fantasy\nCountries: Poland\nLanguages: Polish\nKeywords: Not recorded\nPlot: The film is set just before Poland's communist regime came to an end, and the central character is a provincial censor (Janusz Gajos), a tired, sloppy, lonely man, whose wife has long since left him. For him, censorship is both an art and a game, but he does not enjoy it. During the screeing of a sentimental Polish melodrama called \"Daybreak\" at the Liberty cinema across the road from the censor's office, the actors start to rebel and refuse to speak their lines. This is anarchy, and when the censor is unable to control the situation, senior party officials are called in. Eventually a film critic notes that the situation reminds of \"The Purple Rose of Cairo\" by Woody Allen and brings a reel of the film to demonstrate. The officials watch the film with amusement until another mix-up occurs: the second projector is turned on accidentally and superimposes \"Daybreak\" over \"Purple Rose\"."
+      },
+      {
+        "docid": "117299",
+        "text": "Title: Covjek koji je volio sprovode\nType: movie\nYear: 1989\nRuntime minutes: None\nActors: Aleksic, Marija; Anusic, Zdenka; Borcic, Davor; Dulic, Vlatko; Festini, Boris; Frajt, Bozidarka; Gadzic, Gordana; Glad, Emil; Gotovac, Tomislav; Jelic, Toso; Jukic, Slavica; Jurcec, Franjo; Jurdana, Srecko; Levaj, Otokar; Lipljin, Tomislav; Malec-Utrobcic, Jasna; Matavulj, Stojan; Matkovic, Jadranka; Matujec, Vanja; Poprzen, Danilo; Serbedzija, Rade; Sovagovic, Fabijan; Torjanac, Zvonimir; Vidovic, Ivica; Vladetic, Darko; Vuk, Mario\nDirectors: Tadic, Zoran\nWriters: Jelacic-Buzimski, Dubravko; Pavlicic, Pavao\nProducers: Not recorded\nGenres: Drama; Thriller; Crime\nCountries: Yugoslavia\nLanguages: Serbo-Croatian\nKeywords: Not recorded\nPlot: Filip lives in the small town of Samobor, which is near Zagreb. He works in the local library as a librarian. Even though he moved to the small town many years ago, he still misses the bustle of life in Zagreb. However, his boring routine is interrupted by the arrival of a new library manager, the pretty Elza. Soon, however, a series of strange deaths happen."
+      }
+    ],
+    "gold_evidence_delivered": null,
+    "original_judge_correctness_0_to_1": 0.0,
+    "audited_grade_0_to_2": 0.0,
+    "audit_source": "original_LLM_judge",
+    "failure_type": "Unsupported answer to nonexistent entity",
+    "failure_stage": "grounding + citation",
+    "root_cause_interpretation": "No gold documents exist. The answer invents actor-film associations and cites 117299 for Ze Wang, whose actual document ID is 669719.",
+    "proposed_remedy_not_tested": "Check entity existence, calibrate relevance thresholds and validate citation-to-claim alignment."
+  }
+]

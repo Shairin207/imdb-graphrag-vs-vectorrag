@@ -1,0 +1,14 @@
+{
+  "input_records": 5000,
+  "eligible_movies": 3806,
+  "selected_movies": 2000,
+  "seed": 42,
+  "target": 2000,
+  "projected_nodes": 46478,
+  "projected_edges": 77151,
+  "exclusions": {
+    "non_movie": 1194
+  },
+  "node_budget": 50000,
+  "edge_budget": 150000
+}

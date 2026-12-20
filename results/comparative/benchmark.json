@@ -1,0 +1,436 @@
+[
+  {
+    "qid": "Q01",
+    "question_type": "single-hop",
+    "question": "What are the director(s) of \"E.T.: The Extra-Terrestrial\" (1982)?",
+    "gold_answer": "Spielberg, Steven",
+    "gold_docids": [
+      "163988"
+    ],
+    "gold_entities": [
+      "Movie:163988"
+    ],
+    "gold_items": [
+      "Spielberg, Steven"
+    ]
+  },
+  {
+    "qid": "Q02",
+    "question_type": "single-hop",
+    "question": "What are the genres of \"11:14\" (2003)?",
+    "gold_answer": "Comedy; Crime; Thriller",
+    "gold_docids": [
+      "002061"
+    ],
+    "gold_entities": [
+      "Movie:002061"
+    ],
+    "gold_items": [
+      "Comedy",
+      "Crime",
+      "Thriller"
+    ]
+  },
+  {
+    "qid": "Q03",
+    "question_type": "single-hop",
+    "question": "What are the languages of \"Harold & Kumar Go to White Castle\" (2004)?",
+    "gold_answer": "Hindi; English",
+    "gold_docids": [
+      "230713"
+    ],
+    "gold_entities": [
+      "Movie:230713"
+    ],
+    "gold_items": [
+      "Hindi",
+      "English"
+    ]
+  },
+  {
+    "qid": "Q04",
+    "question_type": "single-hop",
+    "question": "What are the runtime in minutes of \"Dumbo\" (1941)?",
+    "gold_answer": "64",
+    "gold_docids": [
+      "161990"
+    ],
+    "gold_entities": [
+      "Movie:161990"
+    ],
+    "gold_items": [
+      "64"
+    ]
+  },
+  {
+    "qid": "Q05",
+    "question_type": "single-hop",
+    "question": "What are the countries of \"The Young Ones\" (1961)?",
+    "gold_answer": "UK",
+    "gold_docids": [
+      "602930"
+    ],
+    "gold_entities": [
+      "Movie:602930"
+    ],
+    "gold_items": [
+      "UK"
+    ]
+  },
+  {
+    "qid": "Q06",
+    "question_type": "single-hop",
+    "question": "What are the release year of \"You Can Count on Me\" (2000)?",
+    "gold_answer": "2000",
+    "gold_docids": [
+      "666272"
+    ],
+    "gold_entities": [
+      "Movie:666272"
+    ],
+    "gold_items": [
+      "2000"
+    ]
+  },
+  {
+    "qid": "Q07",
+    "question_type": "multi-hop",
+    "question": "What are the director(s) of the 1982 movie(s) featuring \"Henry Thomas\"?",
+    "gold_answer": "Spielberg, Steven",
+    "gold_docids": [
+      "163988"
+    ],
+    "gold_entities": [
+      "Person:Thomas, Henry (I)"
+    ],
+    "gold_items": [
+      "Spielberg, Steven"
+    ]
+  },
+  {
+    "qid": "Q08",
+    "question_type": "multi-hop",
+    "question": "What are the director(s) of the 2003 movie(s) featuring \"Colin Hanks\"?",
+    "gold_answer": "Marcks, Greg",
+    "gold_docids": [
+      "002061"
+    ],
+    "gold_entities": [
+      "Person:Hanks, Colin"
+    ],
+    "gold_items": [
+      "Marcks, Greg"
+    ]
+  },
+  {
+    "qid": "Q09",
+    "question_type": "multi-hop",
+    "question": "What are the genres of the 2003 movie(s) featuring \"Ben Foster\"?",
+    "gold_answer": "Comedy; Crime; Thriller",
+    "gold_docids": [
+      "002061"
+    ],
+    "gold_entities": [
+      "Person:Foster, Ben (I)",
+      "Person:Foster, Ben (XII)"
+    ],
+    "gold_items": [
+      "Comedy",
+      "Crime",
+      "Thriller"
+    ]
+  },
+  {
+    "qid": "Q10",
+    "question_type": "multi-hop",
+    "question": "What are the genres of the 1982 movie(s) featuring \"Drew Barrymore\"?",
+    "gold_answer": "Adventure; Drama; Family; Fantasy; Sci-Fi",
+    "gold_docids": [
+      "163988"
+    ],
+    "gold_entities": [
+      "Person:Barrymore, Drew (I)"
+    ],
+    "gold_items": [
+      "Adventure",
+      "Drama",
+      "Family",
+      "Fantasy",
+      "Sci-Fi"
+    ]
+  },
+  {
+    "qid": "Q11",
+    "question_type": "multi-hop",
+    "question": "What are the director(s) of the 2005 movie(s) featuring \"Henry Thomas\"?",
+    "gold_answer": "Ryan, Ari",
+    "gold_docids": [
+      "563478"
+    ],
+    "gold_entities": [
+      "Person:Thomas, Henry (I)"
+    ],
+    "gold_items": [
+      "Ryan, Ari"
+    ]
+  },
+  {
+    "qid": "Q12",
+    "question_type": "multi-hop",
+    "question": "What are the genres of the 2000 movie(s) featuring \"Matthew Broderick\"?",
+    "gold_answer": "Drama",
+    "gold_docids": [
+      "666272"
+    ],
+    "gold_entities": [
+      "Person:Broderick, Matthew (I)"
+    ],
+    "gold_items": [
+      "Drama"
+    ]
+  },
+  {
+    "qid": "Q13",
+    "question_type": "aggregation",
+    "question": "How many distinct genres are listed for \"Of Golf and God\" (2008)?",
+    "gold_answer": "1",
+    "gold_docids": [
+      "407485"
+    ],
+    "gold_entities": [
+      "Movie:407485"
+    ],
+    "gold_items": [
+      "1"
+    ]
+  },
+  {
+    "qid": "Q14",
+    "question_type": "aggregation",
+    "question": "How many distinct actors are listed for \"Dumbo\" (1941)?",
+    "gold_answer": "17",
+    "gold_docids": [
+      "161990"
+    ],
+    "gold_entities": [
+      "Movie:161990"
+    ],
+    "gold_items": [
+      "17"
+    ]
+  },
+  {
+    "qid": "Q15",
+    "question_type": "aggregation",
+    "question": "How many distinct countries are listed for \"Harold & Kumar Go to White Castle\" (2004)?",
+    "gold_answer": "3",
+    "gold_docids": [
+      "230713"
+    ],
+    "gold_entities": [
+      "Movie:230713"
+    ],
+    "gold_items": [
+      "3"
+    ]
+  },
+  {
+    "qid": "Q16",
+    "question_type": "aggregation",
+    "question": "How many movies in this corpus feature \"Henry Thomas\"?",
+    "gold_answer": "3",
+    "gold_docids": [
+      "002061",
+      "163988",
+      "563478"
+    ],
+    "gold_entities": [
+      "Person:Thomas, Henry (I)"
+    ],
+    "gold_items": [
+      "3"
+    ]
+  },
+  {
+    "qid": "Q17",
+    "question_type": "aggregation",
+    "question": "How many movies in this corpus were directed by \"Steven Spielberg\"?",
+    "gold_answer": "1",
+    "gold_docids": [
+      "163988"
+    ],
+    "gold_entities": [
+      "Person:Spielberg, Steven"
+    ],
+    "gold_items": [
+      "1"
+    ]
+  },
+  {
+    "qid": "Q18",
+    "question_type": "aggregation",
+    "question": "How many movies in this corpus feature \"Colin Hanks\"?",
+    "gold_answer": "1",
+    "gold_docids": [
+      "002061"
+    ],
+    "gold_entities": [
+      "Person:Hanks, Colin"
+    ],
+    "gold_items": [
+      "1"
+    ]
+  },
+  {
+    "qid": "Q19",
+    "question_type": "semantic",
+    "question": "Which movie is about a baby elephant mocked for his huge ears who is helped by a mouse?",
+    "gold_answer": "Dumbo",
+    "gold_docids": [
+      "161990"
+    ],
+    "gold_entities": [],
+    "gold_items": [
+      "Dumbo"
+    ]
+  },
+  {
+    "qid": "Q20",
+    "question_type": "semantic",
+    "question": "Which movie follows two hungry friends on a journey to find burgers after a television advertisement?",
+    "gold_answer": "Harold & Kumar Go to White Castle",
+    "gold_docids": [
+      "230713"
+    ],
+    "gold_entities": [],
+    "gold_items": [
+      "Harold & Kumar Go to White Castle"
+    ]
+  },
+  {
+    "qid": "Q21",
+    "question_type": "semantic",
+    "question": "Which movie follows a pizza delivery worker who summons God after breaking up with his girlfriend?",
+    "gold_answer": "Of Golf and God",
+    "gold_docids": [
+      "407485"
+    ],
+    "gold_entities": [],
+    "gold_items": [
+      "Of Golf and God"
+    ]
+  },
+  {
+    "qid": "Q22",
+    "question_type": "semantic",
+    "question": "Which movie involves a youth club threatened by a property developer and a mystery singer on pirate radio?",
+    "gold_answer": "The Young Ones",
+    "gold_docids": [
+      "602930"
+    ],
+    "gold_entities": [],
+    "gold_items": [
+      "The Young Ones"
+    ]
+  },
+  {
+    "qid": "Q23",
+    "question_type": "semantic",
+    "question": "Which movie follows a computer chip salesman who gets a kidney transplant and becomes obsessed with biotechnology?",
+    "gold_answer": "Replica",
+    "gold_docids": [
+      "460508"
+    ],
+    "gold_entities": [],
+    "gold_items": [
+      "Replica"
+    ]
+  },
+  {
+    "qid": "Q24",
+    "question_type": "semantic",
+    "question": "Which movie features Betty Boop helping Grampy become mayor and deal with citizens’ complaints?",
+    "gold_answer": "The Candid Candidate",
+    "gold_docids": [
+      "547262"
+    ],
+    "gold_entities": [],
+    "gold_items": [
+      "The Candid Candidate"
+    ]
+  },
+  {
+    "qid": "Q25",
+    "question_type": "unanswerable",
+    "question": "What is the worldwide box office revenue of \"E.T.: The Extra-Terrestrial\" (1982)?",
+    "gold_answer": "The dataset does not provide enough information to answer this question.",
+    "gold_docids": [],
+    "gold_entities": [
+      "Movie:163988"
+    ],
+    "gold_items": [
+      "The dataset does not provide enough information to answer this question."
+    ]
+  },
+  {
+    "qid": "Q26",
+    "question_type": "unanswerable",
+    "question": "What is the production budget of \"Harold & Kumar Go to White Castle\" (2004)?",
+    "gold_answer": "The dataset does not provide enough information to answer this question.",
+    "gold_docids": [],
+    "gold_entities": [
+      "Movie:230713"
+    ],
+    "gold_items": [
+      "The dataset does not provide enough information to answer this question."
+    ]
+  },
+  {
+    "qid": "Q27",
+    "question_type": "unanswerable",
+    "question": "What is the official IMDb user rating of \"The Young Ones\" (1961)?",
+    "gold_answer": "The dataset does not provide enough information to answer this question.",
+    "gold_docids": [],
+    "gold_entities": [
+      "Movie:602930"
+    ],
+    "gold_items": [
+      "The dataset does not provide enough information to answer this question."
+    ]
+  },
+  {
+    "qid": "Q28",
+    "question_type": "unanswerable",
+    "question": "What is the opening-weekend ticket sales of \"Of Golf and God\" (2008)?",
+    "gold_answer": "The dataset does not provide enough information to answer this question.",
+    "gold_docids": [],
+    "gold_entities": [
+      "Movie:407485"
+    ],
+    "gold_items": [
+      "The dataset does not provide enough information to answer this question."
+    ]
+  },
+  {
+    "qid": "Q29",
+    "question_type": "unanswerable",
+    "question": "Which movies in this corpus feature \"zz_no_such_actor_zz\"?",
+    "gold_answer": "The dataset does not provide enough information to answer this question.",
+    "gold_docids": [],
+    "gold_entities": [],
+    "gold_items": [
+      "The dataset does not provide enough information to answer this question."
+    ]
+  },
+  {
+    "qid": "Q30",
+    "question_type": "unanswerable",
+    "question": "Which movies in this corpus feature \"zz_missing_director_zz\"?",
+    "gold_answer": "The dataset does not provide enough information to answer this question.",
+    "gold_docids": [],
+    "gold_entities": [],
+    "gold_items": [
+      "The dataset does not provide enough information to answer this question."
+    ]
+  }
+]

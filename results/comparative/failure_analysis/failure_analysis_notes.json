@@ -1,0 +1,7 @@
+{
+  "selected_cases": 8,
+  "distinct_questions": 7,
+  "selection": "Purposive illustrative cases, not a random sample or failure-rate estimate.",
+  "method": "Original answers and full delivered evidence retained; case interpretations based on observed outputs.",
+  "limitations": "Internal generator reasoning is not observable; proposed remedies are untested. Original metrics and human annotations unchanged."
+}

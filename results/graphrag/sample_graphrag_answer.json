@@ -1,0 +1,208 @@
+{
+  "system": "GraphRAG",
+  "model": "microsoft/Phi-4-mini-instruct",
+  "question": "Summarize E.T.: The Extra-Terrestrial (1982), including its plot, cast, director and genres.",
+  "retrieved_docids": [
+    "163988"
+  ],
+  "evidence": [
+    {
+      "docid": "163988",
+      "title": "E.T.: The Extra-Terrestrial",
+      "year": 1982,
+      "people": [
+        {
+          "name": "Spielberg, Steven",
+          "role": "DIRECTED"
+        },
+        {
+          "name": "Spielberg, Steven",
+          "role": "PRODUCED"
+        },
+        {
+          "name": "Mathison, Melissa",
+          "role": "PRODUCED"
+        },
+        {
+          "name": "Kennedy, Kathleen (I)",
+          "role": "PRODUCED"
+        },
+        {
+          "name": "Mathison, Melissa",
+          "role": "WROTE"
+        },
+        {
+          "name": "Coyote, Peter",
+          "role": "ACTED_IN"
+        },
+        {
+          "name": "Thomas, Henry (I)",
+          "role": "ACTED_IN"
+        },
+        {
+          "name": "Howell, C. Thomas",
+          "role": "ACTED_IN"
+        },
+        {
+          "name": "Kogan, Milt",
+          "role": "ACTED_IN"
+        },
+        {
+          "name": "Hellendall, Jean-Paul",
+          "role": "ACTED_IN"
+        },
+        {
+          "name": "Barrymore, Drew (I)",
+          "role": "ACTED_IN"
+        },
+        {
+          "name": "Barton, Robert (I)",
+          "role": "ACTED_IN"
+        },
+        {
+          "name": "Berkson, David (I)",
+          "role": "ACTED_IN"
+        },
+        {
+          "name": "Cameron, Susan (I)",
+          "role": "ACTED_IN"
+        },
+        {
+          "name": "Carlberg, David",
+          "role": "ACTED_IN"
+        },
+        {
+          "name": "Darrell, Michael",
+          "role": "ACTED_IN"
+        },
+        {
+          "name": "Eleniak, Erika",
+          "role": "ACTED_IN"
+        },
+        {
+          "name": "Fowler Jr., Will",
+          "role": "ACTED_IN"
+        },
+        {
+          "name": "Frye, Sean",
+          "role": "ACTED_IN"
+        },
+        {
+          "name": "Grossman, Ted (I)",
+          "role": "ACTED_IN"
+        },
+        {
+          "name": "Hartnett, Barbara",
+          "role": "ACTED_IN"
+        },
+        {
+          "name": "Lampone, Alexander",
+          "role": "ACTED_IN"
+        },
+        {
+          "name": "Lampone, Diane",
+          "role": "ACTED_IN"
+        },
+        {
+          "name": "Lepre, Michael",
+          "role": "ACTED_IN"
+        },
+        {
+          "name": "Lockhart, Anne (I)",
+          "role": "ACTED_IN"
+        },
+        {
+          "name": "MacNaughton, Robert",
+          "role": "ACTED_IN"
+        },
+        {
+          "name": "Makoff, Rhoda",
+          "role": "ACTED_IN"
+        },
+        {
+          "name": "Martel, K.C.",
+          "role": "ACTED_IN"
+        },
+        {
+          "name": "Murphy, Robert (III)",
+          "role": "ACTED_IN"
+        },
+        {
+          "name": "O'Dell, David M. (III)",
+          "role": "ACTED_IN"
+        },
+        {
+          "name": "Pesavento, Richard",
+          "role": "ACTED_IN"
+        },
+        {
+          "name": "Sherry, Tom (I)",
+          "role": "ACTED_IN"
+        },
+        {
+          "name": "Suskin, Mitch",
+          "role": "ACTED_IN"
+        },
+        {
+          "name": "Swingler, Richard (I)",
+          "role": "ACTED_IN"
+        },
+        {
+          "name": "Toth, Frank (I)",
+          "role": "ACTED_IN"
+        }
+      ],
+      "genres": [
+        "Drama",
+        "Sci-Fi",
+        "Family",
+        "Adventure",
+        "Fantasy"
+      ],
+      "countries": [
+        "USA"
+      ],
+      "languages": [
+        "English"
+      ],
+      "keywords": [
+        "alien",
+        "gay-slur",
+        "death",
+        "children",
+        "forest",
+        "friendship",
+        "brother-brother-relationship",
+        "character-name-in-title",
+        "mother-son-relationship",
+        "stuffed-animal",
+        "beer",
+        "california",
+        "drunk-scene",
+        "school",
+        "cult-favorite",
+        "running",
+        "brother-sister-relationship",
+        "lifting-person-in-air",
+        "dog",
+        "bicycle"
+      ],
+      "plots": [
+        "Elliot is your normal boy, until one day, when he meets a little lost alien. Elliot decides to keep the alien, in which he gives the name E.T. Elliot works with E.T. in trying to find him a way to get back home. Elliot must make the difficult sacrifice. Whether to help his new friend or to lose him? Whatever the decision is, Elliot must keep him hidden, as someone else is out to look for him."
+      ]
+    }
+  ],
+  "answer": "E.T.: The Extra-Terrestrial (1982) is a drama, sci-fi, family, adventure, fantasy film directed by Steven Spielberg, produced by Spielberg, Melissa Mathison, Kathleen Kennedy, and starring Peter Coyote as E.T., Henry Thomas as Elliot, C. Thomas Howell as Mr. Henderson, Milt Kogan as Mr. Henderson's son, Jean-Paul Hellendall as Mr. Henderson, Drew Barrymore as Mrs. Henderson, Robert Barton as Mr. Henderson, David Berkson as Mr. Henderson, Susan Cameron as Mrs. Henderson, David Carlberg as Mr. Henderson, Michael Darrell as Mr. Henderson, Erika Eleniak as Mrs. Henderson, Will Fowler Jr. as Mr. Henderson, Sean Frye as Mr. Henderson, Ted Grossman as Mr. Henderson, Barbara Hartnett as Mrs. Henderson, Alexander Lampone as Mr. Henderson, Diane Lampone as Mrs. Henderson, Michael Lepre as Mr. Henderson, Anne Lockhart as Mrs. Henderson, Robert MacNaughton as Mr. Henderson, Rhoda Makoff as Mrs. Henderson, K.C. Martel as Mr. Henderson, Robert Murphy as Mr. Henderson, David M. O'Dell as Mr. Henderson, Richard Pesavento as Mr. Henderson, Tom Sherry as Mr. Henderson, Mitch Suskin as Mr. Henderson, Richard Swingler as Mr. Henderson, Frank Toth as Mr. Henderson. The plot centers around a boy named Elliot who befriends a lost alien named E.T. Elliot helps E.T. find a way home, but must make the difficult decision to sacrifice his friendship to keep E.T. hidden from others who want to capture him. The film features themes of friendship, sacrifice, and the bond between siblings. It is a cult-favorite film that has been praised for its storytelling, performances, and memorable scenes. The film is",
+  "raw_model_answer": "E.T.: The Extra-Terrestrial (1982) is a drama, sci-fi, family, adventure, fantasy film directed by Steven Spielberg, produced by Spielberg, Melissa Mathison, Kathleen Kennedy, and starring Peter Coyote as E.T., Henry Thomas as Elliot, C. Thomas Howell as Mr. Henderson, Milt Kogan as Mr. Henderson's son, Jean-Paul Hellendall as Mr. Henderson, Drew Barrymore as Mrs. Henderson, Robert Barton as Mr. Henderson, David Berkson as Mr. Henderson, Susan Cameron as Mrs. Henderson, David Carlberg as Mr. Henderson, Michael Darrell as Mr. Henderson, Erika Eleniak as Mrs. Henderson, Will Fowler Jr. as Mr. Henderson, Sean Frye as Mr. Henderson, Ted Grossman as Mr. Henderson, Barbara Hartnett as Mrs. Henderson, Alexander Lampone as Mr. Henderson, Diane Lampone as Mrs. Henderson, Michael Lepre as Mr. Henderson, Anne Lockhart as Mrs. Henderson, Robert MacNaughton as Mr. Henderson, Rhoda Makoff as Mrs. Henderson, K.C. Martel as Mr. Henderson, Robert Murphy as Mr. Henderson, David M. O'Dell as Mr. Henderson, Richard Pesavento as Mr. Henderson, Tom Sherry as Mr. Henderson, Mitch Suskin as Mr. Henderson, Richard Swingler as Mr. Henderson, Frank Toth as Mr. Henderson. The plot centers around a boy named Elliot who befriends a lost alien named E.T. Elliot helps E.T. find a way home, but must make the difficult decision to sacrifice his friendship to keep E.T. hidden from others who want to capture him. The film features themes of friendship, sacrifice, and the bond between siblings. It is a cult-favorite film that has been praised for its storytelling, performances, and memorable scenes. The film is",
+  "citation_audit": {
+    "retrieved_docids": [
+      "163988"
+    ],
+    "model_cited_docids": [],
+    "invalid_citations": [],
+    "citation_status": "MISSING"
+  },
+  "evidence_first_showcase": "E.T.: The Extra-Terrestrial (1982) [163988]\nDirector(s): Spielberg, Steven [163988]\nSelected cast (dataset names): Barrymore, Drew (I), Barton, Robert (I), Berkson, David (I), Cameron, Susan (I), Carlberg, David [163988]\nGenres: Drama, Sci-Fi, Family, Adventure, Fantasy [163988]\nPlot (retrieved text): Elliot is your normal boy, until one day, when he meets a little lost alien. Elliot decides to keep the alien, in which he gives the name E.T. Elliot works with E.T. in trying to find him a way to get back home. Elliot must make the difficult sacrifice. Whether to help his new friend or to lose him? Whatever the decision is, Elliot must keep him hidden, as someone else is out to look for him. [163988]",
+  "generation_seconds": 27.6105,
+  "faithfulness_review": "Manual review required; citation presence is not proof of factual accuracy."
+}

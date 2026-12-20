@@ -1,0 +1,15 @@
+# Dependency list taken from the original notebook install/import cells.
+# Kaggle supplies torch, CUDA drivers, IPython and kaggle_secrets.
+# This is not a tested lockfile.
+transformers==5.20.2
+accelerate
+bitsandbytes
+sentencepiece
+faiss-cpu
+neo4j
+scikit-learn
+numpy
+pandas
+matplotlib
+tqdm
+rarfile

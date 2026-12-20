@@ -1,0 +1,72 @@
+{
+  "corpus": "imdb_2000_seed42",
+  "question_count": 30,
+  "question_type_counts": {
+    "single-hop": 6,
+    "multi-hop": 6,
+    "aggregation": 6,
+    "semantic": 6,
+    "unanswerable": 6
+  },
+  "main_generator": "microsoft/Phi-4-mini-instruct",
+  "ablation_generator": "Qwen/Qwen2.5-1.5B-Instruct",
+  "judge": "Qwen/Qwen2.5-7B-Instruct",
+  "ablation_question_ids": [
+    "Q01",
+    "Q02",
+    "Q07",
+    "Q08",
+    "Q13",
+    "Q14",
+    "Q19",
+    "Q20",
+    "Q25",
+    "Q26"
+  ],
+  "top_k": 5,
+  "max_input_tokens": 4096,
+  "max_new_tokens": 384,
+  "main_responses": 60,
+  "all_responses": 80,
+  "valid_judgements": 80,
+  "error_cases": 21,
+  "human_judge_agreement": {
+    "status": "COMPLETED",
+    "human_count": 10,
+    "valid_judge_count": 10,
+    "exact_correctness_agreement": 0.8
+  },
+  "note": "Main retrieval metrics exclude unanswerable; pilot and hybrid retrieval-only results are separate.",
+  "metric_audit": {
+    "scope": "60 main-model responses; original ablation and raw judge results unchanged",
+    "method": "10 human labels override matching rows; exact full-response refusal rules correct remaining clear refusals; other rows retain original judge scores",
+    "limitation": "Audited correctness is a partially corrected judge-derived score, not independent full benchmark key-item accuracy. Citation metric only checks ID membership with original parser.",
+    "source_counts": {
+      "original_LLM_judge": 33,
+      "explicit_refusal_rule": 17,
+      "human_review": 10
+    }
+  },
+  "fairness_audit": {
+    "question_count": 30,
+    "answerable_count": 24,
+    "distinct_gold_movies": 10,
+    "structured_gold_verified": 18,
+    "original_metrics_preserved": true,
+    "limitations": [
+      "Template-aligned benchmark; no independent holdout tested here.",
+      "Q06 contains its answer in the question.",
+      "Semantic relevance may be non-exhaustive.",
+      "Name normalization can merge ambiguous identities.",
+      "Different retrieval and aggregation capabilities; comparison is end-to-end.",
+      "Hybrid answer generation not evaluated; latency environments differ."
+    ]
+  },
+  "failure_analysis": {
+    "selected_cases": 8,
+    "distinct_questions": 7,
+    "selection": "Purposive illustrative cases, not a random sample or failure-rate estimate.",
+    "method": "Original answers and full delivered evidence retained; case interpretations based on observed outputs.",
+    "limitations": "Internal generator reasoning is not observable; proposed remedies are untested. Original metrics and human annotations unchanged."
+  }
+}

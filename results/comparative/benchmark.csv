@@ -1,0 +1,31 @@
+qid,question_type,question,gold_answer,gold_docids,gold_entities,gold_items
+Q01,single-hop,"What are the director(s) of ""E.T.: The Extra-Terrestrial"" (1982)?","Spielberg, Steven",['163988'],['Movie:163988'],"['Spielberg, Steven']"
+Q02,single-hop,"What are the genres of ""11:14"" (2003)?",Comedy; Crime; Thriller,['002061'],['Movie:002061'],"['Comedy', 'Crime', 'Thriller']"
+Q03,single-hop,"What are the languages of ""Harold & Kumar Go to White Castle"" (2004)?",Hindi; English,['230713'],['Movie:230713'],"['Hindi', 'English']"
+Q04,single-hop,"What are the runtime in minutes of ""Dumbo"" (1941)?",64,['161990'],['Movie:161990'],['64']
+Q05,single-hop,"What are the countries of ""The Young Ones"" (1961)?",UK,['602930'],['Movie:602930'],['UK']
+Q06,single-hop,"What are the release year of ""You Can Count on Me"" (2000)?",2000,['666272'],['Movie:666272'],['2000']
+Q07,multi-hop,"What are the director(s) of the 1982 movie(s) featuring ""Henry Thomas""?","Spielberg, Steven",['163988'],"['Person:Thomas, Henry (I)']","['Spielberg, Steven']"
+Q08,multi-hop,"What are the director(s) of the 2003 movie(s) featuring ""Colin Hanks""?","Marcks, Greg",['002061'],"['Person:Hanks, Colin']","['Marcks, Greg']"
+Q09,multi-hop,"What are the genres of the 2003 movie(s) featuring ""Ben Foster""?",Comedy; Crime; Thriller,['002061'],"['Person:Foster, Ben (I)', 'Person:Foster, Ben (XII)']","['Comedy', 'Crime', 'Thriller']"
+Q10,multi-hop,"What are the genres of the 1982 movie(s) featuring ""Drew Barrymore""?",Adventure; Drama; Family; Fantasy; Sci-Fi,['163988'],"['Person:Barrymore, Drew (I)']","['Adventure', 'Drama', 'Family', 'Fantasy', 'Sci-Fi']"
+Q11,multi-hop,"What are the director(s) of the 2005 movie(s) featuring ""Henry Thomas""?","Ryan, Ari",['563478'],"['Person:Thomas, Henry (I)']","['Ryan, Ari']"
+Q12,multi-hop,"What are the genres of the 2000 movie(s) featuring ""Matthew Broderick""?",Drama,['666272'],"['Person:Broderick, Matthew (I)']",['Drama']
+Q13,aggregation,"How many distinct genres are listed for ""Of Golf and God"" (2008)?",1,['407485'],['Movie:407485'],['1']
+Q14,aggregation,"How many distinct actors are listed for ""Dumbo"" (1941)?",17,['161990'],['Movie:161990'],['17']
+Q15,aggregation,"How many distinct countries are listed for ""Harold & Kumar Go to White Castle"" (2004)?",3,['230713'],['Movie:230713'],['3']
+Q16,aggregation,"How many movies in this corpus feature ""Henry Thomas""?",3,"['002061', '163988', '563478']","['Person:Thomas, Henry (I)']",['3']
+Q17,aggregation,"How many movies in this corpus were directed by ""Steven Spielberg""?",1,['163988'],"['Person:Spielberg, Steven']",['1']
+Q18,aggregation,"How many movies in this corpus feature ""Colin Hanks""?",1,['002061'],"['Person:Hanks, Colin']",['1']
+Q19,semantic,Which movie is about a baby elephant mocked for his huge ears who is helped by a mouse?,Dumbo,['161990'],[],['Dumbo']
+Q20,semantic,Which movie follows two hungry friends on a journey to find burgers after a television advertisement?,Harold & Kumar Go to White Castle,['230713'],[],['Harold & Kumar Go to White Castle']
+Q21,semantic,Which movie follows a pizza delivery worker who summons God after breaking up with his girlfriend?,Of Golf and God,['407485'],[],['Of Golf and God']
+Q22,semantic,Which movie involves a youth club threatened by a property developer and a mystery singer on pirate radio?,The Young Ones,['602930'],[],['The Young Ones']
+Q23,semantic,Which movie follows a computer chip salesman who gets a kidney transplant and becomes obsessed with biotechnology?,Replica,['460508'],[],['Replica']
+Q24,semantic,Which movie features Betty Boop helping Grampy become mayor and deal with citizens’ complaints?,The Candid Candidate,['547262'],[],['The Candid Candidate']
+Q25,unanswerable,"What is the worldwide box office revenue of ""E.T.: The Extra-Terrestrial"" (1982)?",The dataset does not provide enough information to answer this question.,[],['Movie:163988'],['The dataset does not provide enough information to answer this question.']
+Q26,unanswerable,"What is the production budget of ""Harold & Kumar Go to White Castle"" (2004)?",The dataset does not provide enough information to answer this question.,[],['Movie:230713'],['The dataset does not provide enough information to answer this question.']
+Q27,unanswerable,"What is the official IMDb user rating of ""The Young Ones"" (1961)?",The dataset does not provide enough information to answer this question.,[],['Movie:602930'],['The dataset does not provide enough information to answer this question.']
+Q28,unanswerable,"What is the opening-weekend ticket sales of ""Of Golf and God"" (2008)?",The dataset does not provide enough information to answer this question.,[],['Movie:407485'],['The dataset does not provide enough information to answer this question.']
+Q29,unanswerable,"Which movies in this corpus feature ""zz_no_such_actor_zz""?",The dataset does not provide enough information to answer this question.,[],[],['The dataset does not provide enough information to answer this question.']
+Q30,unanswerable,"Which movies in this corpus feature ""zz_missing_director_zz""?",The dataset does not provide enough information to answer this question.,[],[],['The dataset does not provide enough information to answer this question.']

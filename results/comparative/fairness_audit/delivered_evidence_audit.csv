@@ -1,0 +1,3 @@
+system,retrieved_records,sent_records,queries_with_gold_lost,delivered_hit_at_5,delivered_recall_at_5,median_context_tokens,llm_bypasses
+GraphRAG,54,54,0,1.0,1.0,831.5,2
+VectorRAG,150,150,0,0.6666666666666666,0.6666666666666666,2235.5,0

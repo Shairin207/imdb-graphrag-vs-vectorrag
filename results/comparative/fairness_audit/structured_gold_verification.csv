@@ -1,0 +1,19 @@
+qid,question_type,question,original_gold,source_items,source_docids,gold_items_match,gold_docids_match
+Q01,single-hop,"What are the director(s) of ""E.T.: The Extra-Terrestrial"" (1982)?","Spielberg, Steven","[""Spielberg, Steven""]","[""163988""]",True,True
+Q02,single-hop,"What are the genres of ""11:14"" (2003)?",Comedy; Crime; Thriller,"[""Comedy"", ""Crime"", ""Thriller""]","[""002061""]",True,True
+Q03,single-hop,"What are the languages of ""Harold & Kumar Go to White Castle"" (2004)?",Hindi; English,"[""English"", ""Hindi""]","[""230713""]",True,True
+Q04,single-hop,"What are the runtime in minutes of ""Dumbo"" (1941)?",64,"[""64""]","[""161990""]",True,True
+Q05,single-hop,"What are the countries of ""The Young Ones"" (1961)?",UK,"[""UK""]","[""602930""]",True,True
+Q06,single-hop,"What are the release year of ""You Can Count on Me"" (2000)?",2000,"[""2000""]","[""666272""]",True,True
+Q07,multi-hop,"What are the director(s) of the 1982 movie(s) featuring ""Henry Thomas""?","Spielberg, Steven","[""Spielberg, Steven""]","[""163988""]",True,True
+Q08,multi-hop,"What are the director(s) of the 2003 movie(s) featuring ""Colin Hanks""?","Marcks, Greg","[""Marcks, Greg""]","[""002061""]",True,True
+Q09,multi-hop,"What are the genres of the 2003 movie(s) featuring ""Ben Foster""?",Comedy; Crime; Thriller,"[""Comedy"", ""Crime"", ""Thriller""]","[""002061""]",True,True
+Q10,multi-hop,"What are the genres of the 1982 movie(s) featuring ""Drew Barrymore""?",Adventure; Drama; Family; Fantasy; Sci-Fi,"[""Adventure"", ""Drama"", ""Family"", ""Fantasy"", ""Sci-Fi""]","[""163988""]",True,True
+Q11,multi-hop,"What are the director(s) of the 2005 movie(s) featuring ""Henry Thomas""?","Ryan, Ari","[""Ryan, Ari""]","[""563478""]",True,True
+Q12,multi-hop,"What are the genres of the 2000 movie(s) featuring ""Matthew Broderick""?",Drama,"[""Drama""]","[""666272""]",True,True
+Q13,aggregation,"How many distinct genres are listed for ""Of Golf and God"" (2008)?",1,"[""1""]","[""407485""]",True,True
+Q14,aggregation,"How many distinct actors are listed for ""Dumbo"" (1941)?",17,"[""17""]","[""161990""]",True,True
+Q15,aggregation,"How many distinct countries are listed for ""Harold & Kumar Go to White Castle"" (2004)?",3,"[""3""]","[""230713""]",True,True
+Q16,aggregation,"How many movies in this corpus feature ""Henry Thomas""?",3,"[""3""]","[""002061"", ""163988"", ""563478""]",True,True
+Q17,aggregation,"How many movies in this corpus were directed by ""Steven Spielberg""?",1,"[""1""]","[""163988""]",True,True
+Q18,aggregation,"How many movies in this corpus feature ""Colin Hanks""?",1,"[""1""]","[""002061""]",True,True

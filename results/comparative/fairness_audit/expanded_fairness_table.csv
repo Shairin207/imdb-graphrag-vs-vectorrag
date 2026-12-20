@@ -1,0 +1,17 @@
+factor,GraphRAG,VectorRAG
+Corpus,Same 2000 movies and IDs,Same
+Questions,30 fixed and independent gold references,Same
+Generator,"Phi-4-mini-instruct, greedy, NF4, 384 output tokens",Same
+Context,"4096 input-token upper bound, top 5 movie IDs, same text field labels",Same budget; GraphRAG can compute aggregates
+Retriever,"Neo4j entity linking, Cypher, plot term matching",BGE-small + FAISS cosine
+Judge,Qwen2.5-7B-Instruct and one shared rubric,Same
+Ablation,"10 identical balanced questions, Qwen2.5-1.5B",Same
+Hardware,T4 GPU and remote Aura,T4 GPU and local FAISS
+Decoding and seed,Greedy; seed 42,Greedy; seed 42
+Evidence formatting,Sorted graph fields; empty fields; computed counts when applicable,Serialized source records; Not recorded markers
+Evidence quantity,Up to 5; can return no records,5 unique movies per saved query
+No-evidence policy,Shared fallback; invoked on Q29 and Q30,Shared fallback; not invoked in saved main run
+Aggregation capability,Cypher count added to evidence,Generator reasons from retrieved records
+Benchmark coverage,24 answerable questions; 10 distinct gold movies,Same benchmark; gold sets may not exhaust semantic relevance
+Hybrid comparator,Graph compared to hybrid for retrieval only,Dense main baseline; hybrid retrieval-only supplement
+Timing interpretation,Remote Aura latency includes network overhead,Local FAISS retrieval includes query embedding; setup excluded

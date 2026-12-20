@@ -1,0 +1,10 @@
+{
+  "scope": "60 main-model responses; original ablation and raw judge results unchanged",
+  "method": "10 human labels override matching rows; exact full-response refusal rules correct remaining clear refusals; other rows retain original judge scores",
+  "limitation": "Audited correctness is a partially corrected judge-derived score, not independent full benchmark key-item accuracy. Citation metric only checks ID membership with original parser.",
+  "source_counts": {
+    "original_LLM_judge": 33,
+    "explicit_refusal_rule": 17,
+    "human_review": 10
+  }
+}
